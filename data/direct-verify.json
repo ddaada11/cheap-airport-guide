@@ -1,0 +1,113 @@
+{
+  "at": "2026-12-01",
+  "criteria": "① 不开代理（国内直连）能打开官网 ② 官网首页/套餐页直接显示价格（不用登录） ③ 直连线路",
+  "directCheck": [
+    {
+      "name": "Matcha Network",
+      "host": "matcha.fo",
+      "direct": true,
+      "ms": 1027,
+      "priceVisible": true
+    },
+    {
+      "name": "无忧链接",
+      "host": "wuyoulianjie.my",
+      "direct": true,
+      "ms": 7454,
+      "priceVisible": true,
+      "note": "能开但 7.4 秒很慢，WuyouLink 产品官网(pricing页)有价"
+    },
+    {
+      "name": "大军网络",
+      "host": "okxb.ccwu.cc",
+      "direct": true,
+      "ms": 1633,
+      "priceVisible": false,
+      "note": "登录页，价格需登录"
+    },
+    {
+      "name": "ReiaNEXT",
+      "host": "next.rka.jp",
+      "direct": true,
+      "ms": 1792,
+      "priceVisible": false
+    },
+    {
+      "name": "Bridge",
+      "host": "bridge.rhdnhc.com",
+      "direct": true,
+      "ms": 2221,
+      "priceVisible": false,
+      "note": "邀请码必填"
+    },
+    {
+      "name": "机机通",
+      "host": "s.yyzs.de",
+      "direct": true,
+      "ms": 4276,
+      "priceVisible": false
+    },
+    {
+      "name": "隐士",
+      "host": "hermit.best",
+      "direct": true,
+      "ms": 2773,
+      "priceVisible": false,
+      "note": "SPA，标题只有 landing.mainText"
+    },
+    {
+      "name": "以蓝只因网",
+      "host": "airnet.8mi.tech",
+      "direct": true,
+      "ms": 661,
+      "priceVisible": false
+    },
+    {
+      "name": "gohezu",
+      "host": "gohezu.cn",
+      "direct": true,
+      "ms": 1187,
+      "priceVisible": false,
+      "note": "Xboard"
+    },
+    {
+      "name": "anning私有云",
+      "host": "panel.020917.xyz",
+      "direct": true,
+      "ms": 1215,
+      "priceVisible": false
+    },
+    {
+      "name": "订阅观察",
+      "host": "fengkong.mjvpnx.com",
+      "direct": true,
+      "ms": 1414,
+      "priceVisible": false
+    },
+    {
+      "name": "ParaWorld",
+      "host": "paraworldlink.com",
+      "direct": true,
+      "ms": 2450,
+      "priceVisible": true,
+      "note": "有 3天免费试用，100/200/300G 档，价格在面板里"
+    }
+  ],
+  "blocked": [
+    {
+      "host": "xn--9kqv4zdq7a.com",
+      "name": "药娘云",
+      "note": "不开代理打不开，必须挂梯子才能访问官网"
+    },
+    {
+      "host": "lujiji.top",
+      "name": "星辰VPN",
+      "note": "不开代理打不开"
+    },
+    {
+      "host": "m.mingfeng-mall.xyz",
+      "name": "云起机场",
+      "note": "不开代理打不开"
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "at": "2026-12-01",
+  "theme": "一元机场 · 直连档",
+  "verified": [
+    {
+      "name": "药娘云",
+      "host": "xn--9kqv4zdq7a.com",
+      "url": "https://xn--9kqv4zdq7a.com/#/register",
+      "priceNote": "官网套餐页明示（核对日 2026-11-24）",
+      "plans": [
+        {
+          "price": 1.99,
+          "cycle": "月",
+          "gb": 100,
+          "note": "100G流量"
+        },
+        {
+          "price": 3.88,
+          "cycle": "月",
+          "gb": 500,
+          "note": "500G流量"
+        },
+        {
+          "price": 5.55,
+          "cycle": "月",
+          "gb": 1000,
+          "note": "1000G 王牌套餐"
+        },
+        {
+          "price": 19.99,
+          "cycle": "不限时",
+          "gb": 1000,
+          "note": "一次性 1000G"
+        }
+      ],
+      "perks": [
+        "流媒体解锁",
+        "全平台客户端",
+        "支付宝/微信/USDT",
+        "发推领100GB",
+        "邀请返利10%",
+        "2500+注册用户"
+      ],
+      "station": "自有面板 + 开放平台（可开子账号分销）"
+    },
+    {
+      "name": "Matcha Network",
+      "host": "matcha.su",
+      "url": "https://matcha.fo/register",
+      "priceNote": "官网 pricing 页明示",
+      "plans": [
+        {
+          "price": 24,
+          "cycle": "年",
+          "gb": 128,
+          "note": "STD 128G/月，折合 2 元/月"
+        },
+        {
+          "price": 15,
+          "cycle": "季",
+          "gb": 512,
+          "note": "PRO 512G/月，折合 5 元/月"
+        },
+        {
+          "price": 9,
+          "cycle": "月",
+          "gb": 1024,
+          "note": "MAX 1T/月"
+        }
+      ],
+      "perks": [
+        "全直连",
+        "不限速不限设备",
+        "无倍率套路",
+        "港台日美新",
+        "解锁流媒体和 AI",
+        "自研内核无日志"
+      ],
+      "station": "自研面板"
+    },
+    {
+      "name": "星辰VPN",
+      "host": "lujiji.top",
+      "url": "https://lujiji.top/auth/register",
+      "priceNote": "官网明示（限时 6 折）",
+      "plans": [
+        {
+          "price": 9.9,
+          "cycle": "月",
+          "gb": 300,
+          "note": "原价 16.5，6折"
+        },
+        {
+          "price": 17.77,
+          "cycle": "月",
+          "gb": 600,
+          "note": "原价 29.62"
+        },
+        {
+          "price": 39,
+          "cycle": "月",
+          "gb": 1000,
+          "note": "原价 65，不限设备"
+        }
+      ],
+      "perks": [
+        "VLESS+TLS",
+        "新用户 50G/30天免费体验",
+        "有 TG 频道"
+      ],
+      "station": "面板"
+    },
+    {
+      "name": "无忧链接",
+      "host": "wuyoulianjie.my",
+      "url": "https://vip02.worryfreeaff.com/#/?code=XT1WDPvr",
+      "priceNote": "官网产品页明示",
+      "plans": [
+        {
+          "price": 6,
+          "cycle": "月",
+          "gb": 40,
+          "note": "MINI"
+        },
+        {
+          "price": 19,
+          "cycle": "月",
+          "gb": 100,
+          "note": "舒心"
+        },
+        {
+          "price": 33,
+          "cycle": "月",
+          "gb": 200,
+          "note": "省心"
+        }
+      ],
+      "perks": [
+        "按流量计费",
+        "4 平台客户端",
+        "订阅制"
+      ],
+      "station": "面板"
+    },
+    {
+      "name": "云起机场",
+      "host": "m.mingfeng-mall.xyz",
+      "url": "https://m.mingfeng-mall.xyz/",
+      "priceNote": "官网明示",
+      "plans": [
+        {
+          "price": 12,
+          "cycle": "月",
+          "gb": 75,
+          "note": "VPS直连轻量版，约85ms"
+        },
+        {
+          "price": 20,
+          "cycle": "月",
+          "gb": 500,
+          "note": "VPS直连畅享版"
+        }
+      ],
+      "perks": [
+        "VPS 直连",
+        "4 小时免费试用",
+        "不限设备",
+        "1天无理由退款",
+        "Hysteria2"
+      ],
+      "station": "面板 + 代架服务"
+    }
+  ],
+  "dropped": [
+    {
+      "host": "ylccloud.top",
+      "reason": "打开是「Latest @ Sites」盗版资源导航，非机场"
+    },
+    {
+      "host": "ztcloud.xyz",
+      "reason": "已变成 Sedo 域名出售页"
+    },
+    {
+      "host": "zjyun.xyz",
+      "reason": "GoDaddy 域名出售页"
+    },
+    {
+      "host": "tehuicloud.top",
+      "reason": "DNS 解析失败"
+    },
+    {
+      "host": "pin.dianping.men",
+      "reason": "DNS 解析失败"
+    },
+    {
+      "host": "fdyes.shop",
+      "reason": "连不上"
+    }
+  ]
+}

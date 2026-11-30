@@ -94,6 +94,49 @@
       "rate": "",
       "settle": "",
       "note": "二猫云 · 20元/130G起 · 全IEPL专线 · 2.5Gbps · 不限设备"
+    },
+    "matcha.fo": {
+      "code": "WBK1PJD6",
+      "url": "https://matcha.fo/register?invite=WBK1PJD6",
+      "rate": "",
+      "settle": "",
+      "note": "Matcha Network · 24元/年 128G/月（2元/月），15元/季 512G/月，9元/月 1TB · 不开代理可打开"
+    },
+    "matcha.su": {
+      "code": "WBK1PJD6",
+      "url": "https://matcha.fo/register?invite=WBK1PJD6",
+      "rate": "",
+      "settle": "",
+      "note": "Matcha Network · 24元/年 128G/月（2元/月），15元/季 512G/月，9元/月 1TB · 不开代理可打开"
+    },
+    "xn--9kqv4zdq7a.com": {
+      "code": "JGuXjqQi",
+      "url": "https://xn--9kqv4zdq7a.com/#/register?code=JGuXjqQi",
+      "rate": "10%",
+      "settle": "满¥10 可提 USDT",
+      "note": "药娘云 · 1.99元/100G，3.88元/500G，5.55元/1000G，19.99元/不限时1000G · 不开代理打不开（需梯子访问官网）"
+    },
+    "paraworldlink.com": {
+      "code": "6570964",
+      "url": "https://paraworldlink.com/register/",
+      "rate": "",
+      "settle": "",
+      "note": "ParaWorld 平行世界 · 100G月付16.5元（新人8.5折约14元）· 3天免费试用 · 仅邀请码无推广链接，注册时手填 6570964",
+      "codeOnly": true
+    },
+    "lujiji.top": {
+      "code": "3a90b5602a",
+      "url": "https://lujiji.top/auth/register?code=3a90b5602a",
+      "rate": "",
+      "settle": "",
+      "note": "星辰VPN · 300G月付9.9元 / 600G 17.77元 / 1000G 39元 / 300G季付29.7元 · 新用户50G/30天免费试用 · 直连可开"
+    },
+    "m.mingfeng-mall.xyz": {
+      "code": "G5J72M",
+      "url": "https://m.mingfeng-mall.xyz/?ref=G5J72M",
+      "rate": "",
+      "settle": "",
+      "note": "云起机场 · 12元/75G、20元/500G · 24小时/1GB 免费试用 · 1天内无理由退款"
     }
   }
 }

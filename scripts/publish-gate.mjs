@@ -13,7 +13,9 @@ import { fileURLToPath } from 'node:url'
 import { dirname, join } from 'node:path'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
-const target = process.argv.includes('--repo1') ? join(root, 'README.md') : join(root, 'repo2', 'README.md')
+const target = process.argv.includes('--repo1') ? join(root, 'README.md')
+  : process.argv.includes('--repo3') ? join(root, 'repo3', 'README.md')
+  : join(root, 'repo2', 'README.md')
 
 if (!existsSync(target)) {
   console.error(`✘ 找不到 ${target}`)

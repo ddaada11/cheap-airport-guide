@@ -7,6 +7,7 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { dirname, join } from 'node:path'
 import topic from '../data/topic-2.mjs'
+import trials from '../data/trials.mjs'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const OUT_DIR = join(root, 'repo2')
@@ -182,6 +183,20 @@ push(
   ''
 )
 push('---', '')
+
+// 免费试用专章（跨仓库共用）
+if (trials.length) {
+  push('## 免费试用清单（先白嫖，再决定买不买）', '')
+  push('> 专线价位也有能先试的。**「需梯子」= 官网国内直连打不开，要先有别的梯子才能注册。**', '')
+  push('| 机场 | 试用额度 | 国内直连 | 说明 |')
+  push('| :--- | :--- | :---: | :--- |')
+  for (const t of trials) {
+    push(`| **${t.name}** | ${t.trial} | ${t.needProxy ? '❌ 需梯子' : '✅ 可直连'} | ${t.detail} |`)
+  }
+  push('')
+  push('---', '')
+  push('')
+}
 
 // 互链
 push('## 另一份清单', '')

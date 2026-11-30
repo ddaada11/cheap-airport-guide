@@ -1,0 +1,58 @@
+[
+  {
+    "name": "freesocks.org",
+    "host": "freesocks.org",
+    "title": "FreeSocks",
+    "panel": true,
+    "status": 200
+  },
+  {
+    "name": "heisfree",
+    "host": "heisfree.net",
+    "title": "Xboard",
+    "panel": true,
+    "status": 200
+  },
+  {
+    "name": "秀云",
+    "host": "rustyun-a.top",
+    "title": "控制台 · RustCloud",
+    "panel": true,
+    "status": 200
+  },
+  {
+    "name": "老狗",
+    "host": "laogouvpn.com",
+    "title": "老狗机场｜朋克科技全球网络｜老狗机场",
+    "panel": false,
+    "status": 200
+  },
+  {
+    "name": "LRT",
+    "host": "lrtjc.xyz",
+    "title": "Just a moment...",
+    "panel": false,
+    "status": 403
+  },
+  {
+    "name": "bmjc",
+    "host": "bmjc.xyz",
+    "title": "Just a moment...",
+    "panel": false,
+    "status": 403
+  },
+  {
+    "name": "f9vip",
+    "host": "dash.f9vip.net",
+    "title": "Just a moment...",
+    "panel": false,
+    "status": 403
+  },
+  {
+    "name": "voyracloud",
+    "host": "voyracloud.com",
+    "title": "VoyraCloud: AI Infrastructure — VPS, Mac",
+    "panel": false,
+    "status": 200
+  }
+]

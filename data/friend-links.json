@@ -1,0 +1,68 @@
+{
+  "updated": "2026-11-14T11:58:09.083Z",
+  "seeds": 11,
+  "candidates": 2,
+  "verified": 0,
+  "note": "verified = 页面有 2 项以上机场面板特征（登录/注册/订阅/套餐/Clash 等），且不是域名停放页",
+  "items": [],
+  "raw": [
+    {
+      "seed": "xn--4gq62f52gdss.top",
+      "found": 0,
+      "links": []
+    },
+    {
+      "seed": "app.fanqiangxia.com",
+      "found": 0,
+      "links": []
+    },
+    {
+      "seed": "hhneko.xyz",
+      "found": 0,
+      "links": []
+    },
+    {
+      "seed": "xn--wtq35pfyd55o.co",
+      "found": 0,
+      "links": []
+    },
+    {
+      "seed": "edu.uodoo.bid",
+      "found": 2,
+      "links": [
+        "font.sec.miui.com",
+        "lib.baomitu.com"
+      ]
+    },
+    {
+      "seed": "feiniaoyun.xyz",
+      "found": 0,
+      "links": []
+    },
+    {
+      "seed": "avbiu.azjstq.xyz",
+      "found": 0,
+      "links": []
+    },
+    {
+      "seed": "sygzfd.kexintztz2.xyz",
+      "found": 0,
+      "links": []
+    },
+    {
+      "seed": "plmxs.fjumpy.mom",
+      "found": 0,
+      "links": []
+    },
+    {
+      "seed": "love3.p6m6.com",
+      "found": 0,
+      "links": []
+    },
+    {
+      "seed": "safvsf.erercatbiu.ink",
+      "found": 0,
+      "links": []
+    }
+  ]
+}

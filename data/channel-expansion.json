@@ -1,0 +1,83 @@
+{
+  "at": "2026-11-16",
+  "source": "https://404ms.com/vpn （老牌机场导航页）",
+  "total": 17,
+  "tested": 15,
+  "panelConfirmed": [
+    {
+      "host": "aicoffee.app",
+      "title": "Coffee Cloud"
+    },
+    {
+      "host": "cmynetwork.com",
+      "title": "红莓网络 CMYNetwork"
+    },
+    {
+      "host": "luyuyun.pro",
+      "title": "鹿语云"
+    },
+    {
+      "host": "kuromis.com",
+      "title": "库洛米机场（429 但面板存在）"
+    }
+  ],
+  "likely": [
+    {
+      "host": "amytelecom.info",
+      "title": "AmyTelecom 高端IPLC专线"
+    },
+    {
+      "host": "cordc.net",
+      "title": "CordCloud"
+    },
+    {
+      "host": "naiyovpn.com",
+      "title": "奶油 CreamData"
+    },
+    {
+      "host": "tomatocloud.cc",
+      "title": "TomatoCloud"
+    },
+    {
+      "host": "quantum-air.xyz",
+      "title": "量子航空"
+    },
+    {
+      "host": "cotota.app",
+      "title": "CitrusLab"
+    },
+    {
+      "host": "vpn07.com",
+      "title": "VPN07"
+    },
+    {
+      "host": "conyss.uk",
+      "title": "Conyss"
+    },
+    {
+      "host": "tianhang.org",
+      "title": "天航（CF 挑战）"
+    }
+  ],
+  "dead": [
+    "x-air.pubiic.com",
+    "nexitallysafe.com"
+  ],
+  "fromV2EX": [
+    {
+      "host": "xflash.pro",
+      "title": "XFLASH",
+      "status": "真面板"
+    },
+    {
+      "host": "dir3.bnaffloop.com",
+      "title": "Bitz Net",
+      "status": "真面板"
+    },
+    {
+      "host": "dw.p2gg.com",
+      "title": "DaWang 大王",
+      "status": "门户页"
+    }
+  ]
+}

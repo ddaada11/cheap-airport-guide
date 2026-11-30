@@ -1,0 +1,146 @@
+[
+  {
+    "host": "tehuicloud.top",
+    "name": "特惠机场",
+    "price": 1,
+    "line": "直连",
+    "src": "TG/airportshare",
+    "used": false
+  },
+  {
+    "host": "ylccloud.top",
+    "name": "游乐场",
+    "price": 1,
+    "line": "直连，说是每个月都有优惠码",
+    "src": "TG/airportshare",
+    "used": false
+  },
+  {
+    "host": "xilucloud.top",
+    "name": "西路云",
+    "price": 1,
+    "line": "直连",
+    "src": "TG/airportshare",
+    "used": false
+  },
+  {
+    "host": "dimoyun.top",
+    "name": "迪莫云",
+    "price": 1,
+    "line": "直连，感觉和游戏虾有点像",
+    "src": "TG/airportshare",
+    "used": false
+  },
+  {
+    "host": "youxixia.top",
+    "name": "游戏虾",
+    "price": 1,
+    "line": "直连",
+    "src": "TG/airportshare",
+    "used": false
+  },
+  {
+    "host": "nj.bxvpn.xyz",
+    "name": "暴雪机场",
+    "price": 1,
+    "line": "直连",
+    "src": "TG/airportshare",
+    "used": false
+  },
+  {
+    "host": "rsjc.xyz",
+    "name": "RS机场",
+    "price": 1,
+    "line": "直连，又是anytls",
+    "src": "TG/airportshare",
+    "used": false
+  },
+  {
+    "host": "dtjc.xyz",
+    "name": "地铁机场",
+    "price": 1,
+    "line": "中转，这价格真离谱，比直连都便宜",
+    "src": "TG/airportshare",
+    "used": false
+  },
+  {
+    "host": "qy1357.top",
+    "name": "青云机场",
+    "price": 1,
+    "line": "直连",
+    "src": "TG/airportshare",
+    "used": false
+  },
+  {
+    "host": "ztcloud.xyz",
+    "name": "直通云 ZTCloud",
+    "price": 1.9,
+    "line": "直连",
+    "src": "TG/airportshare",
+    "used": false
+  },
+  {
+    "host": "54264944.xyz",
+    "name": "行将至",
+    "price": 1.9,
+    "line": "直连",
+    "src": "TG/airportshare",
+    "used": false
+  },
+  {
+    "host": "flysky.xn--9kq49d3xy.top",
+    "name": "克拉云",
+    "price": 2,
+    "line": "直连",
+    "src": "TG/airportshare",
+    "used": false
+  },
+  {
+    "host": "portal.adsl.cloud",
+    "name": "ADSLCloud",
+    "price": 2,
+    "line": "直连+中转，节点倍率1.1~5，和GetFreeCloud是一家",
+    "src": "TG/airportshare",
+    "used": false
+  },
+  {
+    "host": "gz-cloud.top",
+    "name": "狗子云",
+    "price": 2,
+    "line": "直连，有部分0.1倍率节点",
+    "src": "TG/airportshare",
+    "used": false
+  },
+  {
+    "host": "xn--9kqz23b19z.com",
+    "name": "良心云",
+    "price": 2,
+    "line": "直连",
+    "src": "TG/airportshare",
+    "used": false
+  },
+  {
+    "host": "szhz.dport.top",
+    "name": "数字航站",
+    "price": 2,
+    "line": "直连，根据节点ip确认，可能和 星港机场  是同一个",
+    "src": "TG/airportshare",
+    "used": false
+  },
+  {
+    "host": "weixiaojichang.xyz",
+    "name": "微笑机场",
+    "price": 2,
+    "line": "直连，使用用全部节点需要支持anytls的客户端，限制设备数量",
+    "src": "TG/airportshare",
+    "used": false
+  },
+  {
+    "host": "di5ji.lat",
+    "name": "第五季机场",
+    "price": 2,
+    "line": "直连",
+    "src": "TG/airportshare",
+    "used": false
+  }
+]

@@ -14,6 +14,7 @@ import { readFileSync, writeFileSync, existsSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { dirname, join } from 'node:path'
 import topic from '../data/topic-1yuan.mjs'
+import trials from '../data/trials.mjs'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const OUT = join(root, 'README.md')
@@ -197,6 +198,20 @@ push('')
 push('> 两份清单的机场**不重叠**：本文只收 1~6 元档，专线机场（IEPL / IPLC）都在另一份里。', '')
 push('---', '')
 push('')
+
+// 免费试用专章（跨仓库共用 data/trials.mjs）
+if (trials.length) {
+  push('## 免费试用清单（先白嫖，再决定买不买）', '')
+  push('> 试用比价格更能降低决策成本。先白嫖几天，把自己常用的网站测一遍，比看十篇评测都准。**「需梯子」= 官网国内直连打不开，要先有别的梯子才能注册。**', '')
+  push('| 机场 | 试用额度 | 国内直连 | 说明 |')
+  push('| :--- | :--- | :---: | :--- |')
+  for (const t of trials) {
+    push(`| **${t.name}** | ${t.trial} | ${t.needProxy ? '❌ 需梯子' : '✅ 可直连'} | ${t.detail} |`)
+  }
+  push('')
+  push('---', '')
+  push('')
+}
 
 // 数据来源
 push('## 数据来源与更新', '')

@@ -15,7 +15,9 @@ import { fileURLToPath } from 'node:url'
 import { dirname, join } from 'node:path'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
-const OUT = join(root, 'data', 'tg.json')
+const OUT_DIR = join(root, 'data', 'tg')
+import { mkdirSync } from 'node:fs'
+mkdirSync(OUT_DIR, { recursive: true })
 
 const argv = process.argv.slice(2)
 const val = (n, d) => {
@@ -25,6 +27,7 @@ const val = (n, d) => {
   return v && !v.startsWith('--') ? v : d
 }
 const CHANNEL = val('channel', 'airportshare')
+const OUT = join(root, 'data', 'tg', CHANNEL + '.json')
 const PAGES = parseInt(val('pages', '20'), 10) || 20
 const UA =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'

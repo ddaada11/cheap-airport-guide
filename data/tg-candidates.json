@@ -1,0 +1,3732 @@
+{
+  "updated": "2026-11-14T12:06:42.252Z",
+  "channels": 5,
+  "total": 124,
+  "newCount": 124,
+  "items": [
+    {
+      "host": "gmail.com",
+      "label": "",
+      "url": "https://gmail.com/",
+      "channels": [
+        "airportbbq1",
+        "jichangcha"
+      ],
+      "channelCount": 2,
+      "prices": [
+        {
+          "price": 8,
+          "gb": null,
+          "cycle": "月",
+          "raw": "8 元/月"
+        }
+      ],
+      "minPrice": 8,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "bit.ly",
+      "label": "https://bit.ly/3JXb1yx",
+      "url": "https://bit.ly/3JXb1yx",
+      "channels": [
+        "airportbbq1",
+        "jichangtj"
+      ],
+      "channelCount": 2,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "168.95.1.1",
+      "label": "168.95.1.1",
+      "url": "http://168.95.1.1/",
+      "channels": [
+        "dijiajichangtuijian",
+        "jichangtj"
+      ],
+      "channelCount": 2,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "168.95.192.1",
+      "label": "168.95.192.1",
+      "url": "http://168.95.192.1/",
+      "channels": [
+        "dijiajichangtuijian",
+        "jichangtj"
+      ],
+      "channelCount": 2,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "208.67.222.222",
+      "label": "208.67.222.222",
+      "url": "http://208.67.222.222/",
+      "channels": [
+        "dijiajichangtuijian",
+        "jichangtj"
+      ],
+      "channelCount": 2,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "208.67.220.220",
+      "label": "208.67.220.220",
+      "url": "http://208.67.220.220/",
+      "channels": [
+        "dijiajichangtuijian",
+        "jichangtj"
+      ],
+      "channelCount": 2,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "94.140.14.14",
+      "label": "94.140.14.14",
+      "url": "http://94.140.14.14/",
+      "channels": [
+        "dijiajichangtuijian",
+        "jichangtj"
+      ],
+      "channelCount": 2,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "94.140.15.15",
+      "label": "94.140.15.15",
+      "url": "http://94.140.15.15/",
+      "channels": [
+        "dijiajichangtuijian",
+        "jichangtj"
+      ],
+      "channelCount": 2,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "dns.alidns.com",
+      "label": "https://dns.alidns.com/dns-query",
+      "url": "https://dns.alidns.com/dns-query",
+      "channels": [
+        "dijiajichangtuijian",
+        "jichangtj"
+      ],
+      "channelCount": 2,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "doh.pub",
+      "label": "https://doh.pub/dns-query",
+      "url": "https://doh.pub/dns-query",
+      "channels": [
+        "dijiajichangtuijian",
+        "jichangtj"
+      ],
+      "channelCount": 2,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "pin.dianping.men",
+      "label": "点击进入",
+      "url": "https://pin.dianping.men/auth/register?code=jP6JVzHo",
+      "channels": [
+        "dijiajichangtuijian"
+      ],
+      "channelCount": 1,
+      "prices": [
+        {
+          "price": 1,
+          "gb": 100,
+          "cycle": "",
+          "raw": "1元100G"
+        }
+      ],
+      "minPrice": 1,
+      "gb": null,
+      "note": "中转",
+      "isNew": true
+    },
+    {
+      "host": "fdyes.shop",
+      "label": "https://fdyes.shop/auth?invite=uuW2vHJw",
+      "url": "https://fdyes.shop/auth?invite=uuW2vHJw",
+      "channels": [
+        "airportshare"
+      ],
+      "channelCount": 1,
+      "prices": [
+        {
+          "price": 2,
+          "gb": 20,
+          "cycle": "月",
+          "raw": "2元/20G/月"
+        },
+        {
+          "price": 3.88,
+          "gb": 100,
+          "cycle": "月",
+          "raw": "3.88元/100G/月"
+        },
+        {
+          "price": 6.88,
+          "gb": 200,
+          "cycle": "月",
+          "raw": "6.88元/200G/月"
+        }
+      ],
+      "minPrice": 2,
+      "gb": null,
+      "note": "中转",
+      "isNew": true
+    },
+    {
+      "host": "cdn.ednovas.org",
+      "label": "EdCloud",
+      "url": "https://cdn.ednovas.org/#/register?code=Ik0AHQqO",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [
+        {
+          "price": 6,
+          "gb": null,
+          "cycle": "",
+          "raw": "6元"
+        }
+      ],
+      "minPrice": 6,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "help.ednovas.me",
+      "label": "",
+      "url": "https://help.ednovas.me/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [
+        {
+          "price": 6,
+          "gb": null,
+          "cycle": "",
+          "raw": "6元"
+        }
+      ],
+      "minPrice": 6,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "hotmail.com",
+      "label": "",
+      "url": "https://hotmail.com/",
+      "channels": [
+        "jichangcha"
+      ],
+      "channelCount": 1,
+      "prices": [
+        {
+          "price": 8,
+          "gb": null,
+          "cycle": "月",
+          "raw": "8 元/月"
+        }
+      ],
+      "minPrice": 8,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "ghfast.top",
+      "label": "",
+      "url": "https://ghfast.top/",
+      "channels": [
+        "jichangcha"
+      ],
+      "channelCount": 1,
+      "prices": [
+        {
+          "price": 8,
+          "gb": null,
+          "cycle": "月",
+          "raw": "8 元/月"
+        }
+      ],
+      "minPrice": 8,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "163.com",
+      "label": "",
+      "url": "https://163.com/",
+      "channels": [
+        "jichangcha"
+      ],
+      "channelCount": 1,
+      "prices": [
+        {
+          "price": 8,
+          "gb": null,
+          "cycle": "月",
+          "raw": "8 元/月"
+        }
+      ],
+      "minPrice": 8,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "jichanghelp.com",
+      "label": "jichanghelp.com",
+      "url": "http://jichanghelp.com/",
+      "channels": [
+        "jichangcha"
+      ],
+      "channelCount": 1,
+      "prices": [
+        {
+          "price": 8,
+          "gb": null,
+          "cycle": "月",
+          "raw": "8 元/月"
+        }
+      ],
+      "minPrice": 8,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "outlook.com",
+      "label": "",
+      "url": "https://outlook.com/",
+      "channels": [
+        "jichangcha"
+      ],
+      "channelCount": 1,
+      "prices": [
+        {
+          "price": 8,
+          "gb": null,
+          "cycle": "月",
+          "raw": "8 元/月"
+        }
+      ],
+      "minPrice": 8,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "atomcode.atomgit.com",
+      "label": "https://atomcode.atomgit.com",
+      "url": "https://atomcode.atomgit.com/",
+      "channels": [
+        "jichangcha"
+      ],
+      "channelCount": 1,
+      "prices": [
+        {
+          "price": 8,
+          "gb": null,
+          "cycle": "月",
+          "raw": "8 元/月"
+        }
+      ],
+      "minPrice": 8,
+      "gb": null,
+      "note": "直连",
+      "isNew": true
+    },
+    {
+      "host": "www.icenova.cc",
+      "label": "",
+      "url": "https://www.icenova.cc/",
+      "channels": [
+        "airportshare"
+      ],
+      "channelCount": 1,
+      "prices": [
+        {
+          "price": 15,
+          "gb": 80,
+          "cycle": "月",
+          "raw": "15元/80G/月"
+        },
+        {
+          "price": 20,
+          "gb": 120,
+          "cycle": "月",
+          "raw": "20元/120G/月"
+        },
+        {
+          "price": 15,
+          "gb": 80,
+          "cycle": "不限时",
+          "raw": "15元/80G/不限时"
+        }
+      ],
+      "minPrice": 15,
+      "gb": null,
+      "note": "不限时",
+      "isNew": true
+    },
+    {
+      "host": "subscription.und32w4732.top",
+      "label": "https://subscription.und32w4732.top/2ed0",
+      "url": "https://subscription.und32w4732.top/2ed0c62b-a0a0-4996-9319-68da8641988a/ss",
+      "channels": [
+        "dijiajichangtuijian"
+      ],
+      "channelCount": 1,
+      "prices": [
+        {
+          "price": 23.9,
+          "gb": null,
+          "cycle": "",
+          "raw": "23.9元"
+        }
+      ],
+      "minPrice": 23.9,
+      "gb": null,
+      "note": "中转",
+      "isNew": true
+    },
+    {
+      "host": "limbopro.com",
+      "label": "https://limbopro.com/",
+      "url": "https://limbopro.com/",
+      "channels": [
+        "airportbbq1"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "service.limbopro.com",
+      "label": "",
+      "url": "https://service.limbopro.com/",
+      "channels": [
+        "airportbbq1"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "blog.nokecloud.top",
+      "label": "注册",
+      "url": "https://blog.nokecloud.top/#/register?code=3wUdVGLV",
+      "channels": [
+        "airportshare"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "kukeyun.cc",
+      "label": "注册",
+      "url": "https://kukeyun.cc/#/register?code=D6EniNoT",
+      "channels": [
+        "airportshare"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "icenova.cc",
+      "label": "https://www.icenova.cc/#/register?code=h",
+      "url": "https://www.icenova.cc/#/register?code=hFJ9zBS6",
+      "channels": [
+        "airportshare"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "snow11.us",
+      "label": "https://www.snow11.us/#/register?code=Pn",
+      "url": "https://www.snow11.us/#/register?code=PnvMVjHY",
+      "channels": [
+        "airportshare"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "xn--48sp91b1l4avee.shop",
+      "label": "注册",
+      "url": "https://xn--48sp91b1l4avee.shop/#/register?code=Rzg2jdBf",
+      "channels": [
+        "airportshare"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "blackpink.lulu.autos",
+      "label": "注册",
+      "url": "https://blackpink.lulu.autos/#/register?code=RaTLYVLB",
+      "channels": [
+        "airportshare"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "ive.teazhan.com",
+      "label": "注册",
+      "url": "https://ive.teazhan.com/#/register?code=GYIQt6gV",
+      "channels": [
+        "airportshare"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "cikeyun.club",
+      "label": "注册",
+      "url": "https://cikeyun.club/#/register?code=GUA7tYQ2",
+      "channels": [
+        "airportshare"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "xn--6stp4p.com",
+      "label": "注册",
+      "url": "https://xn--6stp4p.com/#/register?code=MGb5AnCN",
+      "channels": [
+        "airportshare"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "123xn.cc",
+      "label": "注册",
+      "url": "https://www.123xn.cc/#/register?code=4cOfxtSE",
+      "channels": [
+        "airportshare"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "scsc.fefeef.cn",
+      "label": "https://scsc.fefeef.cn/#/register?code=o",
+      "url": "https://scsc.fefeef.cn/#/register?code=ossI7go9",
+      "channels": [
+        "airportshare"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "ec5smonchl973s.wca1rs59sefb1kl655b0.online",
+      "label": "注册",
+      "url": "https://ec5smonchl973s.wca1rs59sefb1kl655b0.online/#/register?code=CY7byqTw",
+      "channels": [
+        "airportshare"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "proxy.20261917.xyz",
+      "label": "https://proxy.20261917.xyz/",
+      "url": "https://proxy.20261917.xyz/",
+      "channels": [
+        "dijiajichangtuijian"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "xh2.xingheyun.lol",
+      "label": "点击",
+      "url": "https://xh2.xingheyun.lol/#/register?code=p8jChMGP",
+      "channels": [
+        "dijiajichangtuijian"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "svip.xingheyun.sbs",
+      "label": "进入",
+      "url": "https://svip.xingheyun.sbs/register?code=p8jChMGP",
+      "channels": [
+        "dijiajichangtuijian"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "edu.tplinkcloud.me",
+      "label": "点击进入",
+      "url": "https://edu.tplinkcloud.me/auth/register?code=1PhiI0Pi",
+      "channels": [
+        "dijiajichangtuijian"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "fctahfbxlk.eastasia.cloudapp.azure.com",
+      "label": "https://fctahfbxlk.eastasia.cloudapp.azu",
+      "url": "https://fctahfbxlk.eastasia.cloudapp.azure.com/queue/list?token=d90fce10e19b802829399a641d667679",
+      "channels": [
+        "dijiajichangtuijian"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "sub.miaolianyun.vip",
+      "label": "https://sub.miaolianyun.vip/mly_sub?toke",
+      "url": "https://sub.miaolianyun.vip/mly_sub?token=39f77b8848cc6969e4dfb34cae347d73",
+      "channels": [
+        "dijiajichangtuijian"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "aliencloud.net",
+      "label": "点击进入",
+      "url": "https://aliencloud.net/register?code=mhRp3m2m",
+      "channels": [
+        "dijiajichangtuijian"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "114.114.114.114",
+      "label": "114.114.114.114",
+      "url": "http://114.114.114.114/",
+      "channels": [
+        "dijiajichangtuijian"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "doh.opendns.com",
+      "label": "https://doh.opendns.com/dns-query",
+      "url": "https://doh.opendns.com/dns-query",
+      "channels": [
+        "dijiajichangtuijian"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "binfeng.site",
+      "label": "点击注册",
+      "url": "https://www.binfeng.site/#/register?code=jTkEdr8s",
+      "channels": [
+        "dijiajichangtuijian"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "223.5.5.5",
+      "label": "",
+      "url": "https://223.5.5.5/",
+      "channels": [
+        "dijiajichangtuijian"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "fast.6bcloud.top",
+      "label": "点",
+      "url": "https://fast.6bcloud.top/#/register?code=LEgSeDmU",
+      "channels": [
+        "dijiajichangtuijian"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "vip.taoqitu.pro",
+      "label": "点击进入",
+      "url": "https://vip.taoqitu.pro/index.html?register=5P3PPWZM",
+      "channels": [
+        "dijiajichangtuijian"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "qq.com",
+      "label": "",
+      "url": "https://qq.com/",
+      "channels": [
+        "jichangcha"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "help.openai.com",
+      "label": "https://help.openai.com/en/articles/2000",
+      "url": "https://help.openai.com/en/articles/20001406-chatgpt-for-academic-researchers",
+      "channels": [
+        "jichangcha"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "opencode.ai",
+      "label": "https://opencode.ai/v2/docs/console/go",
+      "url": "https://opencode.ai/v2/docs/console/go",
+      "channels": [
+        "jichangcha"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "lunaroute.com",
+      "label": "https://www.lunaroute.com/lp/unlimited-t",
+      "url": "https://www.lunaroute.com/lp/unlimited-tokens-one-fixed-price/",
+      "channels": [
+        "jichangcha"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "getartcraft.com",
+      "label": "官网",
+      "url": "https://getartcraft.com/apps",
+      "channels": [
+        "jichangcha"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "www.lunaroute.com",
+      "label": "",
+      "url": "https://www.lunaroute.com/",
+      "channels": [
+        "jichangcha"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "scripting.fun",
+      "label": "导入",
+      "url": "https://www.scripting.fun/import_scripts/?urls=%5B%22https%3A%2F%2Fgithub.com%2FSylvanRoe%2FScripting%2Fraw%2Frefs%2Fheads%2Fmain%2FDashBoard-Kit%2FDashBoard-Kit.scripting%22%5D",
+      "channels": [
+        "jichangcha"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "muse.ai",
+      "label": "https://muse.ai/join",
+      "url": "https://muse.ai/join",
+      "channels": [
+        "jichangcha"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "api.atria-asi.ai",
+      "label": "https://api.atria-asi.ai",
+      "url": "https://api.atria-asi.ai/",
+      "channels": [
+        "jichangcha"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "discovery.intern-ai.org.cn",
+      "label": "https://discovery.intern-ai.org.cn/chat/",
+      "url": "https://discovery.intern-ai.org.cn/chat/",
+      "channels": [
+        "jichangcha"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "discovery.intern-ai.org",
+      "label": "",
+      "url": "https://discovery.intern-ai.org/",
+      "channels": [
+        "jichangcha"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "126.com",
+      "label": "",
+      "url": "https://126.com/",
+      "channels": [
+        "jichangcha"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "clashplus.io",
+      "label": "clashplus",
+      "url": "https://clashplus.io/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "huarun.win",
+      "label": "https://huarun.win",
+      "url": "https://huarun.win/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "dengta12.com",
+      "label": "官网地址",
+      "url": "https://www.dengta12.com/reg?ref=BVdSMT45&amp;amp;utm_source=invite&amp;amp;utm_medium=referral&amp;amp;utm_campaign=web",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "reurl.cc",
+      "label": "https://reurl.cc/Rq5r6z",
+      "url": "https://reurl.cc/Rq5r6z",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "中转",
+      "isNew": true
+    },
+    {
+      "host": "jichanggo.com",
+      "label": "https://jichanggo.com/已经跑路的机场名单",
+      "url": "https://jichanggo.com/%E5%B7%B2%E7%BB%8F%E8%B7%91%E8%B7%AF%E7%9A%84%E6%9C%BA%E5%9C%BA%E5%90%8D%E5%8D%95",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "中转",
+      "isNew": true
+    },
+    {
+      "host": "jichangnew.com",
+      "label": "https://jichangnew.com/vlesshysteria2",
+      "url": "https://jichangnew.com/vlesshysteria2",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "直连",
+      "isNew": true
+    },
+    {
+      "host": "octogram.site",
+      "label": "https://octogram.site/dcstatus",
+      "url": "https://octogram.site/dcstatus",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "中转",
+      "isNew": true
+    },
+    {
+      "host": "downdetector.com",
+      "label": "https://downdetector.com/status/telegram",
+      "url": "https://downdetector.com/status/telegram/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "中转",
+      "isNew": true
+    },
+    {
+      "host": "youtu0.com",
+      "label": "#悠兔",
+      "url": "https://youtu0.com/?path=register&amp;amp;code=3CxiqyOc",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "中转",
+      "isNew": true
+    },
+    {
+      "host": "beibei.cloud",
+      "label": "#贝贝云",
+      "url": "https://beibei.cloud/?path=register&amp;amp;code=qwqDFEUW",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "suo.st",
+      "label": "#Totorocloud",
+      "url": "https://suo.st/gbKtosX",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "h5.yypro.vip",
+      "label": "#云翼网络",
+      "url": "https://h5.yypro.vip/auth/register?code=nhnB0.88",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "fba01.fbva-ho0.cc",
+      "label": "#Flyingbird",
+      "url": "https://fba01.fbva-ho0.cc/auth/register?code=f34i",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "streisand.pages.dev",
+      "label": "官网",
+      "url": "https://streisand.pages.dev/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "sing-box.sagernet.org",
+      "label": "官网",
+      "url": "https://sing-box.sagernet.org/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "af.kuaifan.club",
+      "label": "快帆",
+      "url": "https://af.kuaifan.club/scripts/click.php?a_aid=610e94298c827&amp;amp;a_bid=b9bf8033",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "getmalus.com",
+      "label": "malus加速器",
+      "url": "https://getmalus.com/buy?affid=A310101085F",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "transocks.com",
+      "label": "穿梭",
+      "url": "https://www.transocks.com/payment?affiliate-code=8bj2xjm",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "golinkcn.com",
+      "label": "golink",
+      "url": "http://www.golinkcn.com/user/register?invite=PJYZKGMS",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "speedcn.in",
+      "label": "speedcn",
+      "url": "https://speedcn.in/guide",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "pandafan.website",
+      "label": "PandaFan",
+      "url": "https://PandaFan.website/?r=313438",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "miaovpn.com",
+      "label": "加速喵",
+      "url": "https://miaovpn.com/start/5SAYNO",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "91ajs.com",
+      "label": "爱加速",
+      "url": "https://www.91ajs.com/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "naifeistation.com",
+      "label": "naifeistation.com/?invite=1969",
+      "url": "http://naifeistation.com/?invite=1969",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "中转",
+      "isNew": true
+    },
+    {
+      "host": "clash-verge-rev.github.io",
+      "label": "https://clash-verge-rev.github.io/index.",
+      "url": "https://clash-verge-rev.github.io/index.html",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "guoguoshop.top",
+      "label": "https://guoguoshop.top",
+      "url": "https://guoguoshop.top/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "downdetector.sg",
+      "label": "https://downdetector.sg/status/twitter/",
+      "url": "https://downdetector.sg/status/twitter/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "beibeilink.top",
+      "label": "官网地址2",
+      "url": "https://beibeilink.top/#/register?code=qwqDFEUW",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "nodeseek.com",
+      "label": "https://www.nodeseek.com/post-674661-1",
+      "url": "https://www.nodeseek.com/post-674661-1",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "ping0.cc",
+      "label": "ping0.cc",
+      "url": "http://ping0.cc/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "www.nodeseek.com",
+      "label": "",
+      "url": "https://www.nodeseek.com/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "mps.gov.cn",
+      "label": "https://www.mps.gov.cn/n2254536/n4904355",
+      "url": "https://www.mps.gov.cn/n2254536/n4904355/c10386242/content.html",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "freedom.gov",
+      "label": "freedom.gov",
+      "url": "http://freedom.gov/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "127.0.0.1",
+      "label": "",
+      "url": "https://127.0.0.1/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "中转",
+      "isNew": true
+    },
+    {
+      "host": "egernapp.com",
+      "label": "官方介绍",
+      "url": "https://egernapp.com/zh-CN/docs/intro/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "wiki.repcz.link",
+      "label": "其它教程",
+      "url": "https://wiki.repcz.link/egern/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "ganwen.nl",
+      "label": "https://www.ganwen.nl",
+      "url": "https://www.ganwen.nl/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "laomao.biz",
+      "label": "官网",
+      "url": "https://laomao.biz/?path=register&amp;amp;code=i0Vv9N5R",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "1ytcom01.1yunti.net",
+      "label": "机场官网",
+      "url": "https://1ytcom01.1yunti.net/register?aff=5LY6r9cJ",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "ash6.com",
+      "label": "适合追求唯一专线的用户。测了几次晚高峰的速度都不错。官网地址",
+      "url": "https://www.ash6.com/register?code=Rp1RvGln",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "mp.weixin.qq.com",
+      "label": "https://mp.weixin.qq.com/s/bd_giuPEyPBu9",
+      "url": "https://mp.weixin.qq.com/s/bd_giuPEyPBu9LTOtC2VHw",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "linux.do",
+      "label": "https://linux.do/t/topic/594999",
+      "url": "https://linux.do/t/topic/594999",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "edge-x.lyf520.xyz",
+      "label": "官网地址",
+      "url": "https://edge-x.lyf520.xyz/#/register?code=pOGAEoeF",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "web3jsq.com",
+      "label": "https://web3jsq.com/f/dW9NXX7v",
+      "url": "https://web3jsq.com/f/dW9NXX7v",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "不限时",
+      "isNew": true
+    },
+    {
+      "host": "183.90.187.13",
+      "label": "",
+      "url": "https://183.90.187.13/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "183.90.187.15",
+      "label": "",
+      "url": "https://183.90.187.15/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "public.dns.iij.jp",
+      "label": "https://public.dns.iij.jp/dns-query",
+      "url": "https://public.dns.iij.jp/dns-query",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "dns.dnswarden.com",
+      "label": "https://dns.dnswarden.com/uncensored",
+      "url": "https://dns.dnswarden.com/uncensored",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "sky.rethinkdns.com",
+      "label": "https://sky.rethinkdns.com/dns-query",
+      "url": "https://sky.rethinkdns.com/dns-query",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "0ms.dev",
+      "label": "https://0ms.dev/dns-query",
+      "url": "https://0ms.dev/dns-query",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "doh.applied-privacy.net",
+      "label": "https://doh.applied-privacy.net/query",
+      "url": "https://doh.applied-privacy.net/query",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "dns.switch.ch",
+      "label": "https://dns.switch.ch/dns-query",
+      "url": "https://dns.switch.ch/dns-query",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "jp.taishan.pro",
+      "label": "官网地址",
+      "url": "https://jp.taishan.pro/#/register?code=HgVGfDEz",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "z1z1.top",
+      "label": "官网：https://www.z1z1.top/vip",
+      "url": "https://www.z1z1.top/vip",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "app.hiddify.com",
+      "label": "https://app.hiddify.com/",
+      "url": "https://app.hiddify.com/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "honven20.dgywzc.com",
+      "label": "机场官网",
+      "url": "https://honven20.dgywzc.com/#/register?code=lEHKtVDi",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "365vpn.org",
+      "label": "官网地址",
+      "url": "https://365vpn.org/?r=ZAATYQ",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "365ld87948.me",
+      "label": "官网地址2",
+      "url": "https://www.365ld87948.me/?r=ZAATYQ",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "my.cloudn.cc",
+      "label": "kycloud机场官网",
+      "url": "https://my.cloudn.cc/aff.php?aff=40961",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "jichangtj.com",
+      "label": "历史测速结果合集",
+      "url": "https://jichangtj.com/stc%E5%8E%86%E5%8F%B2%E6%B5%8B%E9%80%9F%E7%BB%93%E6%9E%9C%E6%95%B4%E5%90%88.htmlhttps://jichangtj.com/stc%E5%8E%86%E5%8F%B2%E6%B5%8B%E9%80%9F%E7%BB%93%E6%9E%9C%E6%95%B4%E5%90%88.html",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "www.z1z1.top",
+      "label": "",
+      "url": "https://www.z1z1.top/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "不限时",
+      "isNew": true
+    },
+    {
+      "host": "mihomo.party",
+      "label": "官方文档",
+      "url": "https://mihomo.party/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "gov.cn",
+      "label": "中国政府网",
+      "url": "https://www.gov.cn/zhengce/content/202409/content_6977766.htm",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    }
+  ],
+  "fresh": [
+    {
+      "host": "gmail.com",
+      "label": "",
+      "url": "https://gmail.com/",
+      "channels": [
+        "airportbbq1",
+        "jichangcha"
+      ],
+      "channelCount": 2,
+      "prices": [
+        {
+          "price": 8,
+          "gb": null,
+          "cycle": "月",
+          "raw": "8 元/月"
+        }
+      ],
+      "minPrice": 8,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "bit.ly",
+      "label": "https://bit.ly/3JXb1yx",
+      "url": "https://bit.ly/3JXb1yx",
+      "channels": [
+        "airportbbq1",
+        "jichangtj"
+      ],
+      "channelCount": 2,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "168.95.1.1",
+      "label": "168.95.1.1",
+      "url": "http://168.95.1.1/",
+      "channels": [
+        "dijiajichangtuijian",
+        "jichangtj"
+      ],
+      "channelCount": 2,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "168.95.192.1",
+      "label": "168.95.192.1",
+      "url": "http://168.95.192.1/",
+      "channels": [
+        "dijiajichangtuijian",
+        "jichangtj"
+      ],
+      "channelCount": 2,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "208.67.222.222",
+      "label": "208.67.222.222",
+      "url": "http://208.67.222.222/",
+      "channels": [
+        "dijiajichangtuijian",
+        "jichangtj"
+      ],
+      "channelCount": 2,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "208.67.220.220",
+      "label": "208.67.220.220",
+      "url": "http://208.67.220.220/",
+      "channels": [
+        "dijiajichangtuijian",
+        "jichangtj"
+      ],
+      "channelCount": 2,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "94.140.14.14",
+      "label": "94.140.14.14",
+      "url": "http://94.140.14.14/",
+      "channels": [
+        "dijiajichangtuijian",
+        "jichangtj"
+      ],
+      "channelCount": 2,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "94.140.15.15",
+      "label": "94.140.15.15",
+      "url": "http://94.140.15.15/",
+      "channels": [
+        "dijiajichangtuijian",
+        "jichangtj"
+      ],
+      "channelCount": 2,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "dns.alidns.com",
+      "label": "https://dns.alidns.com/dns-query",
+      "url": "https://dns.alidns.com/dns-query",
+      "channels": [
+        "dijiajichangtuijian",
+        "jichangtj"
+      ],
+      "channelCount": 2,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "doh.pub",
+      "label": "https://doh.pub/dns-query",
+      "url": "https://doh.pub/dns-query",
+      "channels": [
+        "dijiajichangtuijian",
+        "jichangtj"
+      ],
+      "channelCount": 2,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "pin.dianping.men",
+      "label": "点击进入",
+      "url": "https://pin.dianping.men/auth/register?code=jP6JVzHo",
+      "channels": [
+        "dijiajichangtuijian"
+      ],
+      "channelCount": 1,
+      "prices": [
+        {
+          "price": 1,
+          "gb": 100,
+          "cycle": "",
+          "raw": "1元100G"
+        }
+      ],
+      "minPrice": 1,
+      "gb": null,
+      "note": "中转",
+      "isNew": true
+    },
+    {
+      "host": "fdyes.shop",
+      "label": "https://fdyes.shop/auth?invite=uuW2vHJw",
+      "url": "https://fdyes.shop/auth?invite=uuW2vHJw",
+      "channels": [
+        "airportshare"
+      ],
+      "channelCount": 1,
+      "prices": [
+        {
+          "price": 2,
+          "gb": 20,
+          "cycle": "月",
+          "raw": "2元/20G/月"
+        },
+        {
+          "price": 3.88,
+          "gb": 100,
+          "cycle": "月",
+          "raw": "3.88元/100G/月"
+        },
+        {
+          "price": 6.88,
+          "gb": 200,
+          "cycle": "月",
+          "raw": "6.88元/200G/月"
+        }
+      ],
+      "minPrice": 2,
+      "gb": null,
+      "note": "中转",
+      "isNew": true
+    },
+    {
+      "host": "cdn.ednovas.org",
+      "label": "EdCloud",
+      "url": "https://cdn.ednovas.org/#/register?code=Ik0AHQqO",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [
+        {
+          "price": 6,
+          "gb": null,
+          "cycle": "",
+          "raw": "6元"
+        }
+      ],
+      "minPrice": 6,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "help.ednovas.me",
+      "label": "",
+      "url": "https://help.ednovas.me/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [
+        {
+          "price": 6,
+          "gb": null,
+          "cycle": "",
+          "raw": "6元"
+        }
+      ],
+      "minPrice": 6,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "hotmail.com",
+      "label": "",
+      "url": "https://hotmail.com/",
+      "channels": [
+        "jichangcha"
+      ],
+      "channelCount": 1,
+      "prices": [
+        {
+          "price": 8,
+          "gb": null,
+          "cycle": "月",
+          "raw": "8 元/月"
+        }
+      ],
+      "minPrice": 8,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "ghfast.top",
+      "label": "",
+      "url": "https://ghfast.top/",
+      "channels": [
+        "jichangcha"
+      ],
+      "channelCount": 1,
+      "prices": [
+        {
+          "price": 8,
+          "gb": null,
+          "cycle": "月",
+          "raw": "8 元/月"
+        }
+      ],
+      "minPrice": 8,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "163.com",
+      "label": "",
+      "url": "https://163.com/",
+      "channels": [
+        "jichangcha"
+      ],
+      "channelCount": 1,
+      "prices": [
+        {
+          "price": 8,
+          "gb": null,
+          "cycle": "月",
+          "raw": "8 元/月"
+        }
+      ],
+      "minPrice": 8,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "jichanghelp.com",
+      "label": "jichanghelp.com",
+      "url": "http://jichanghelp.com/",
+      "channels": [
+        "jichangcha"
+      ],
+      "channelCount": 1,
+      "prices": [
+        {
+          "price": 8,
+          "gb": null,
+          "cycle": "月",
+          "raw": "8 元/月"
+        }
+      ],
+      "minPrice": 8,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "outlook.com",
+      "label": "",
+      "url": "https://outlook.com/",
+      "channels": [
+        "jichangcha"
+      ],
+      "channelCount": 1,
+      "prices": [
+        {
+          "price": 8,
+          "gb": null,
+          "cycle": "月",
+          "raw": "8 元/月"
+        }
+      ],
+      "minPrice": 8,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "atomcode.atomgit.com",
+      "label": "https://atomcode.atomgit.com",
+      "url": "https://atomcode.atomgit.com/",
+      "channels": [
+        "jichangcha"
+      ],
+      "channelCount": 1,
+      "prices": [
+        {
+          "price": 8,
+          "gb": null,
+          "cycle": "月",
+          "raw": "8 元/月"
+        }
+      ],
+      "minPrice": 8,
+      "gb": null,
+      "note": "直连",
+      "isNew": true
+    },
+    {
+      "host": "www.icenova.cc",
+      "label": "",
+      "url": "https://www.icenova.cc/",
+      "channels": [
+        "airportshare"
+      ],
+      "channelCount": 1,
+      "prices": [
+        {
+          "price": 15,
+          "gb": 80,
+          "cycle": "月",
+          "raw": "15元/80G/月"
+        },
+        {
+          "price": 20,
+          "gb": 120,
+          "cycle": "月",
+          "raw": "20元/120G/月"
+        },
+        {
+          "price": 15,
+          "gb": 80,
+          "cycle": "不限时",
+          "raw": "15元/80G/不限时"
+        }
+      ],
+      "minPrice": 15,
+      "gb": null,
+      "note": "不限时",
+      "isNew": true
+    },
+    {
+      "host": "subscription.und32w4732.top",
+      "label": "https://subscription.und32w4732.top/2ed0",
+      "url": "https://subscription.und32w4732.top/2ed0c62b-a0a0-4996-9319-68da8641988a/ss",
+      "channels": [
+        "dijiajichangtuijian"
+      ],
+      "channelCount": 1,
+      "prices": [
+        {
+          "price": 23.9,
+          "gb": null,
+          "cycle": "",
+          "raw": "23.9元"
+        }
+      ],
+      "minPrice": 23.9,
+      "gb": null,
+      "note": "中转",
+      "isNew": true
+    },
+    {
+      "host": "limbopro.com",
+      "label": "https://limbopro.com/",
+      "url": "https://limbopro.com/",
+      "channels": [
+        "airportbbq1"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "service.limbopro.com",
+      "label": "",
+      "url": "https://service.limbopro.com/",
+      "channels": [
+        "airportbbq1"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "blog.nokecloud.top",
+      "label": "注册",
+      "url": "https://blog.nokecloud.top/#/register?code=3wUdVGLV",
+      "channels": [
+        "airportshare"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "kukeyun.cc",
+      "label": "注册",
+      "url": "https://kukeyun.cc/#/register?code=D6EniNoT",
+      "channels": [
+        "airportshare"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "icenova.cc",
+      "label": "https://www.icenova.cc/#/register?code=h",
+      "url": "https://www.icenova.cc/#/register?code=hFJ9zBS6",
+      "channels": [
+        "airportshare"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "snow11.us",
+      "label": "https://www.snow11.us/#/register?code=Pn",
+      "url": "https://www.snow11.us/#/register?code=PnvMVjHY",
+      "channels": [
+        "airportshare"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "xn--48sp91b1l4avee.shop",
+      "label": "注册",
+      "url": "https://xn--48sp91b1l4avee.shop/#/register?code=Rzg2jdBf",
+      "channels": [
+        "airportshare"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "blackpink.lulu.autos",
+      "label": "注册",
+      "url": "https://blackpink.lulu.autos/#/register?code=RaTLYVLB",
+      "channels": [
+        "airportshare"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "ive.teazhan.com",
+      "label": "注册",
+      "url": "https://ive.teazhan.com/#/register?code=GYIQt6gV",
+      "channels": [
+        "airportshare"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "cikeyun.club",
+      "label": "注册",
+      "url": "https://cikeyun.club/#/register?code=GUA7tYQ2",
+      "channels": [
+        "airportshare"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "xn--6stp4p.com",
+      "label": "注册",
+      "url": "https://xn--6stp4p.com/#/register?code=MGb5AnCN",
+      "channels": [
+        "airportshare"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "123xn.cc",
+      "label": "注册",
+      "url": "https://www.123xn.cc/#/register?code=4cOfxtSE",
+      "channels": [
+        "airportshare"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "scsc.fefeef.cn",
+      "label": "https://scsc.fefeef.cn/#/register?code=o",
+      "url": "https://scsc.fefeef.cn/#/register?code=ossI7go9",
+      "channels": [
+        "airportshare"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "ec5smonchl973s.wca1rs59sefb1kl655b0.online",
+      "label": "注册",
+      "url": "https://ec5smonchl973s.wca1rs59sefb1kl655b0.online/#/register?code=CY7byqTw",
+      "channels": [
+        "airportshare"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "proxy.20261917.xyz",
+      "label": "https://proxy.20261917.xyz/",
+      "url": "https://proxy.20261917.xyz/",
+      "channels": [
+        "dijiajichangtuijian"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "xh2.xingheyun.lol",
+      "label": "点击",
+      "url": "https://xh2.xingheyun.lol/#/register?code=p8jChMGP",
+      "channels": [
+        "dijiajichangtuijian"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "svip.xingheyun.sbs",
+      "label": "进入",
+      "url": "https://svip.xingheyun.sbs/register?code=p8jChMGP",
+      "channels": [
+        "dijiajichangtuijian"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "edu.tplinkcloud.me",
+      "label": "点击进入",
+      "url": "https://edu.tplinkcloud.me/auth/register?code=1PhiI0Pi",
+      "channels": [
+        "dijiajichangtuijian"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "fctahfbxlk.eastasia.cloudapp.azure.com",
+      "label": "https://fctahfbxlk.eastasia.cloudapp.azu",
+      "url": "https://fctahfbxlk.eastasia.cloudapp.azure.com/queue/list?token=d90fce10e19b802829399a641d667679",
+      "channels": [
+        "dijiajichangtuijian"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "sub.miaolianyun.vip",
+      "label": "https://sub.miaolianyun.vip/mly_sub?toke",
+      "url": "https://sub.miaolianyun.vip/mly_sub?token=39f77b8848cc6969e4dfb34cae347d73",
+      "channels": [
+        "dijiajichangtuijian"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "aliencloud.net",
+      "label": "点击进入",
+      "url": "https://aliencloud.net/register?code=mhRp3m2m",
+      "channels": [
+        "dijiajichangtuijian"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "114.114.114.114",
+      "label": "114.114.114.114",
+      "url": "http://114.114.114.114/",
+      "channels": [
+        "dijiajichangtuijian"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "doh.opendns.com",
+      "label": "https://doh.opendns.com/dns-query",
+      "url": "https://doh.opendns.com/dns-query",
+      "channels": [
+        "dijiajichangtuijian"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "binfeng.site",
+      "label": "点击注册",
+      "url": "https://www.binfeng.site/#/register?code=jTkEdr8s",
+      "channels": [
+        "dijiajichangtuijian"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "223.5.5.5",
+      "label": "",
+      "url": "https://223.5.5.5/",
+      "channels": [
+        "dijiajichangtuijian"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "fast.6bcloud.top",
+      "label": "点",
+      "url": "https://fast.6bcloud.top/#/register?code=LEgSeDmU",
+      "channels": [
+        "dijiajichangtuijian"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "vip.taoqitu.pro",
+      "label": "点击进入",
+      "url": "https://vip.taoqitu.pro/index.html?register=5P3PPWZM",
+      "channels": [
+        "dijiajichangtuijian"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "qq.com",
+      "label": "",
+      "url": "https://qq.com/",
+      "channels": [
+        "jichangcha"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "help.openai.com",
+      "label": "https://help.openai.com/en/articles/2000",
+      "url": "https://help.openai.com/en/articles/20001406-chatgpt-for-academic-researchers",
+      "channels": [
+        "jichangcha"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "opencode.ai",
+      "label": "https://opencode.ai/v2/docs/console/go",
+      "url": "https://opencode.ai/v2/docs/console/go",
+      "channels": [
+        "jichangcha"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "lunaroute.com",
+      "label": "https://www.lunaroute.com/lp/unlimited-t",
+      "url": "https://www.lunaroute.com/lp/unlimited-tokens-one-fixed-price/",
+      "channels": [
+        "jichangcha"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "getartcraft.com",
+      "label": "官网",
+      "url": "https://getartcraft.com/apps",
+      "channels": [
+        "jichangcha"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "www.lunaroute.com",
+      "label": "",
+      "url": "https://www.lunaroute.com/",
+      "channels": [
+        "jichangcha"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "scripting.fun",
+      "label": "导入",
+      "url": "https://www.scripting.fun/import_scripts/?urls=%5B%22https%3A%2F%2Fgithub.com%2FSylvanRoe%2FScripting%2Fraw%2Frefs%2Fheads%2Fmain%2FDashBoard-Kit%2FDashBoard-Kit.scripting%22%5D",
+      "channels": [
+        "jichangcha"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "muse.ai",
+      "label": "https://muse.ai/join",
+      "url": "https://muse.ai/join",
+      "channels": [
+        "jichangcha"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "api.atria-asi.ai",
+      "label": "https://api.atria-asi.ai",
+      "url": "https://api.atria-asi.ai/",
+      "channels": [
+        "jichangcha"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "discovery.intern-ai.org.cn",
+      "label": "https://discovery.intern-ai.org.cn/chat/",
+      "url": "https://discovery.intern-ai.org.cn/chat/",
+      "channels": [
+        "jichangcha"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "discovery.intern-ai.org",
+      "label": "",
+      "url": "https://discovery.intern-ai.org/",
+      "channels": [
+        "jichangcha"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "126.com",
+      "label": "",
+      "url": "https://126.com/",
+      "channels": [
+        "jichangcha"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "clashplus.io",
+      "label": "clashplus",
+      "url": "https://clashplus.io/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "huarun.win",
+      "label": "https://huarun.win",
+      "url": "https://huarun.win/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "dengta12.com",
+      "label": "官网地址",
+      "url": "https://www.dengta12.com/reg?ref=BVdSMT45&amp;amp;utm_source=invite&amp;amp;utm_medium=referral&amp;amp;utm_campaign=web",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "reurl.cc",
+      "label": "https://reurl.cc/Rq5r6z",
+      "url": "https://reurl.cc/Rq5r6z",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "中转",
+      "isNew": true
+    },
+    {
+      "host": "jichanggo.com",
+      "label": "https://jichanggo.com/已经跑路的机场名单",
+      "url": "https://jichanggo.com/%E5%B7%B2%E7%BB%8F%E8%B7%91%E8%B7%AF%E7%9A%84%E6%9C%BA%E5%9C%BA%E5%90%8D%E5%8D%95",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "中转",
+      "isNew": true
+    },
+    {
+      "host": "jichangnew.com",
+      "label": "https://jichangnew.com/vlesshysteria2",
+      "url": "https://jichangnew.com/vlesshysteria2",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "直连",
+      "isNew": true
+    },
+    {
+      "host": "octogram.site",
+      "label": "https://octogram.site/dcstatus",
+      "url": "https://octogram.site/dcstatus",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "中转",
+      "isNew": true
+    },
+    {
+      "host": "downdetector.com",
+      "label": "https://downdetector.com/status/telegram",
+      "url": "https://downdetector.com/status/telegram/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "中转",
+      "isNew": true
+    },
+    {
+      "host": "youtu0.com",
+      "label": "#悠兔",
+      "url": "https://youtu0.com/?path=register&amp;amp;code=3CxiqyOc",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "中转",
+      "isNew": true
+    },
+    {
+      "host": "beibei.cloud",
+      "label": "#贝贝云",
+      "url": "https://beibei.cloud/?path=register&amp;amp;code=qwqDFEUW",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "suo.st",
+      "label": "#Totorocloud",
+      "url": "https://suo.st/gbKtosX",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "h5.yypro.vip",
+      "label": "#云翼网络",
+      "url": "https://h5.yypro.vip/auth/register?code=nhnB0.88",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "fba01.fbva-ho0.cc",
+      "label": "#Flyingbird",
+      "url": "https://fba01.fbva-ho0.cc/auth/register?code=f34i",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "streisand.pages.dev",
+      "label": "官网",
+      "url": "https://streisand.pages.dev/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "sing-box.sagernet.org",
+      "label": "官网",
+      "url": "https://sing-box.sagernet.org/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "af.kuaifan.club",
+      "label": "快帆",
+      "url": "https://af.kuaifan.club/scripts/click.php?a_aid=610e94298c827&amp;amp;a_bid=b9bf8033",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "getmalus.com",
+      "label": "malus加速器",
+      "url": "https://getmalus.com/buy?affid=A310101085F",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "transocks.com",
+      "label": "穿梭",
+      "url": "https://www.transocks.com/payment?affiliate-code=8bj2xjm",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "golinkcn.com",
+      "label": "golink",
+      "url": "http://www.golinkcn.com/user/register?invite=PJYZKGMS",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "speedcn.in",
+      "label": "speedcn",
+      "url": "https://speedcn.in/guide",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "pandafan.website",
+      "label": "PandaFan",
+      "url": "https://PandaFan.website/?r=313438",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "miaovpn.com",
+      "label": "加速喵",
+      "url": "https://miaovpn.com/start/5SAYNO",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "91ajs.com",
+      "label": "爱加速",
+      "url": "https://www.91ajs.com/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "naifeistation.com",
+      "label": "naifeistation.com/?invite=1969",
+      "url": "http://naifeistation.com/?invite=1969",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "中转",
+      "isNew": true
+    },
+    {
+      "host": "clash-verge-rev.github.io",
+      "label": "https://clash-verge-rev.github.io/index.",
+      "url": "https://clash-verge-rev.github.io/index.html",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "guoguoshop.top",
+      "label": "https://guoguoshop.top",
+      "url": "https://guoguoshop.top/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "downdetector.sg",
+      "label": "https://downdetector.sg/status/twitter/",
+      "url": "https://downdetector.sg/status/twitter/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "beibeilink.top",
+      "label": "官网地址2",
+      "url": "https://beibeilink.top/#/register?code=qwqDFEUW",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "nodeseek.com",
+      "label": "https://www.nodeseek.com/post-674661-1",
+      "url": "https://www.nodeseek.com/post-674661-1",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "ping0.cc",
+      "label": "ping0.cc",
+      "url": "http://ping0.cc/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "www.nodeseek.com",
+      "label": "",
+      "url": "https://www.nodeseek.com/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "mps.gov.cn",
+      "label": "https://www.mps.gov.cn/n2254536/n4904355",
+      "url": "https://www.mps.gov.cn/n2254536/n4904355/c10386242/content.html",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "freedom.gov",
+      "label": "freedom.gov",
+      "url": "http://freedom.gov/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "127.0.0.1",
+      "label": "",
+      "url": "https://127.0.0.1/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "中转",
+      "isNew": true
+    },
+    {
+      "host": "egernapp.com",
+      "label": "官方介绍",
+      "url": "https://egernapp.com/zh-CN/docs/intro/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "wiki.repcz.link",
+      "label": "其它教程",
+      "url": "https://wiki.repcz.link/egern/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "ganwen.nl",
+      "label": "https://www.ganwen.nl",
+      "url": "https://www.ganwen.nl/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "laomao.biz",
+      "label": "官网",
+      "url": "https://laomao.biz/?path=register&amp;amp;code=i0Vv9N5R",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "1ytcom01.1yunti.net",
+      "label": "机场官网",
+      "url": "https://1ytcom01.1yunti.net/register?aff=5LY6r9cJ",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "ash6.com",
+      "label": "适合追求唯一专线的用户。测了几次晚高峰的速度都不错。官网地址",
+      "url": "https://www.ash6.com/register?code=Rp1RvGln",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "mp.weixin.qq.com",
+      "label": "https://mp.weixin.qq.com/s/bd_giuPEyPBu9",
+      "url": "https://mp.weixin.qq.com/s/bd_giuPEyPBu9LTOtC2VHw",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "linux.do",
+      "label": "https://linux.do/t/topic/594999",
+      "url": "https://linux.do/t/topic/594999",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "edge-x.lyf520.xyz",
+      "label": "官网地址",
+      "url": "https://edge-x.lyf520.xyz/#/register?code=pOGAEoeF",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "web3jsq.com",
+      "label": "https://web3jsq.com/f/dW9NXX7v",
+      "url": "https://web3jsq.com/f/dW9NXX7v",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "不限时",
+      "isNew": true
+    },
+    {
+      "host": "183.90.187.13",
+      "label": "",
+      "url": "https://183.90.187.13/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "183.90.187.15",
+      "label": "",
+      "url": "https://183.90.187.15/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "public.dns.iij.jp",
+      "label": "https://public.dns.iij.jp/dns-query",
+      "url": "https://public.dns.iij.jp/dns-query",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "dns.dnswarden.com",
+      "label": "https://dns.dnswarden.com/uncensored",
+      "url": "https://dns.dnswarden.com/uncensored",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "sky.rethinkdns.com",
+      "label": "https://sky.rethinkdns.com/dns-query",
+      "url": "https://sky.rethinkdns.com/dns-query",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "0ms.dev",
+      "label": "https://0ms.dev/dns-query",
+      "url": "https://0ms.dev/dns-query",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "doh.applied-privacy.net",
+      "label": "https://doh.applied-privacy.net/query",
+      "url": "https://doh.applied-privacy.net/query",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "dns.switch.ch",
+      "label": "https://dns.switch.ch/dns-query",
+      "url": "https://dns.switch.ch/dns-query",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "jp.taishan.pro",
+      "label": "官网地址",
+      "url": "https://jp.taishan.pro/#/register?code=HgVGfDEz",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "z1z1.top",
+      "label": "官网：https://www.z1z1.top/vip",
+      "url": "https://www.z1z1.top/vip",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "app.hiddify.com",
+      "label": "https://app.hiddify.com/",
+      "url": "https://app.hiddify.com/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "honven20.dgywzc.com",
+      "label": "机场官网",
+      "url": "https://honven20.dgywzc.com/#/register?code=lEHKtVDi",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "365vpn.org",
+      "label": "官网地址",
+      "url": "https://365vpn.org/?r=ZAATYQ",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "365ld87948.me",
+      "label": "官网地址2",
+      "url": "https://www.365ld87948.me/?r=ZAATYQ",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "my.cloudn.cc",
+      "label": "kycloud机场官网",
+      "url": "https://my.cloudn.cc/aff.php?aff=40961",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "jichangtj.com",
+      "label": "历史测速结果合集",
+      "url": "https://jichangtj.com/stc%E5%8E%86%E5%8F%B2%E6%B5%8B%E9%80%9F%E7%BB%93%E6%9E%9C%E6%95%B4%E5%90%88.htmlhttps://jichangtj.com/stc%E5%8E%86%E5%8F%B2%E6%B5%8B%E9%80%9F%E7%BB%93%E6%9E%9C%E6%95%B4%E5%90%88.html",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "www.z1z1.top",
+      "label": "",
+      "url": "https://www.z1z1.top/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "不限时",
+      "isNew": true
+    },
+    {
+      "host": "mihomo.party",
+      "label": "官方文档",
+      "url": "https://mihomo.party/",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    },
+    {
+      "host": "gov.cn",
+      "label": "中国政府网",
+      "url": "https://www.gov.cn/zhengce/content/202409/content_6977766.htm",
+      "channels": [
+        "jichangtj"
+      ],
+      "channelCount": 1,
+      "prices": [],
+      "minPrice": null,
+      "gb": null,
+      "note": "",
+      "isNew": true
+    }
+  ]
+}

@@ -1,0 +1,1276 @@
+{
+  "updated": "2026-11-30T16:37:25.377Z",
+  "mode": "direct (no proxy)",
+  "total": 142,
+  "directCount": 12,
+  "direct": [
+    {
+      "host": "43.139.213.75",
+      "direct": true,
+      "code": 200,
+      "ms": 318,
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "airnet.8mi.tech",
+      "direct": true,
+      "code": 200,
+      "ms": 661,
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "gohezu.cn",
+      "direct": true,
+      "code": 200,
+      "ms": 1187,
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "panel.020917.xyz",
+      "direct": true,
+      "code": 200,
+      "ms": 1215,
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "fengkong.mjvpnx.com",
+      "direct": true,
+      "code": 200,
+      "ms": 1414,
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "okxb.ccwu.cc",
+      "direct": true,
+      "code": 200,
+      "ms": 1633,
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "next.rka.jp",
+      "direct": true,
+      "code": 200,
+      "ms": 1792,
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "bridge.rhdnhc.com",
+      "direct": true,
+      "code": 200,
+      "ms": 2221,
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "paraworldlink.com",
+      "direct": true,
+      "code": 200,
+      "ms": 2450,
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "hermit.best",
+      "direct": true,
+      "code": 200,
+      "ms": 2773,
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "s.yyzs.de",
+      "direct": true,
+      "code": 200,
+      "ms": 4276,
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "wuyoulianjie.my",
+      "direct": true,
+      "code": 200,
+      "ms": 7454,
+      "name": "",
+      "price": null
+    }
+  ],
+  "blocked": [
+    {
+      "host": "api.trumpyun1.com",
+      "direct": false,
+      "code": 0,
+      "ms": 308,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "bajie.info",
+      "direct": false,
+      "code": 0,
+      "ms": 1250,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "ooicat.net",
+      "direct": false,
+      "code": 0,
+      "ms": 1486,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "xn--9kq85xcu6b.com",
+      "direct": false,
+      "code": 0,
+      "ms": 1607,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "xship.top",
+      "direct": false,
+      "code": 0,
+      "ms": 1646,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "xn--1br08j38gwtj.com",
+      "direct": false,
+      "code": 0,
+      "ms": 2058,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "v2user.lzcoo.com",
+      "direct": false,
+      "code": 0,
+      "ms": 2083,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "lujiji.top",
+      "direct": false,
+      "code": 0,
+      "ms": 2528,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "de3.nms267.top",
+      "direct": false,
+      "code": 0,
+      "ms": 2729,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "spiderapp.cc",
+      "direct": false,
+      "code": 0,
+      "ms": 3100,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "gogobgp.com",
+      "direct": false,
+      "code": 0,
+      "ms": 2899,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "panel.rusboost.com",
+      "direct": false,
+      "code": 0,
+      "ms": 3646,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "wujiecloud.top",
+      "direct": false,
+      "code": 0,
+      "ms": 2669,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "gonglingge.com",
+      "direct": false,
+      "code": 0,
+      "ms": 2318,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "dash.hikazuki.net",
+      "direct": false,
+      "code": 0,
+      "ms": 2971,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "yunzhongque.top",
+      "direct": false,
+      "code": 0,
+      "ms": 2369,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "sub2.xyzd.men",
+      "direct": false,
+      "code": 0,
+      "ms": 4317,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "b.kexinyun.app",
+      "direct": false,
+      "code": 0,
+      "ms": 2511,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "net.zinc.run",
+      "direct": false,
+      "code": 0,
+      "ms": 1957,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "jx-c9h3.jl45378.sbs",
+      "direct": false,
+      "code": 0,
+      "ms": 1970,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "jx-n3v6.jl45378.buzz",
+      "direct": false,
+      "code": 0,
+      "ms": 1597,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "xn--3lr80gc1sl4l.xyz",
+      "direct": false,
+      "code": 0,
+      "ms": 1080,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "a.kexinyun.app",
+      "direct": false,
+      "code": 0,
+      "ms": 3751,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "xn--9kqr4kt2l.vip",
+      "direct": false,
+      "code": 0,
+      "ms": 2811,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "vpn38.gn0.cc",
+      "direct": false,
+      "code": 0,
+      "ms": 5804,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "12yuan.top",
+      "direct": false,
+      "code": 0,
+      "ms": 1017,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "luwu.lovechina.life",
+      "direct": false,
+      "code": 0,
+      "ms": 1635,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "go.spiderapp.cc",
+      "direct": false,
+      "code": 0,
+      "ms": 6454,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "wuya.me",
+      "direct": false,
+      "code": 0,
+      "ms": 1390,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "2x.ffg-g.net",
+      "direct": false,
+      "code": 0,
+      "ms": 1423,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "melon.1024.one",
+      "direct": false,
+      "code": 0,
+      "ms": 605,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "matcha.su",
+      "direct": false,
+      "code": 0,
+      "ms": 8009,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "kukeyun.cc",
+      "direct": false,
+      "code": 0,
+      "ms": 8010,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "web3vpn.xyz",
+      "direct": false,
+      "code": 0,
+      "ms": 8007,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "xinv3.860888.xyz",
+      "direct": false,
+      "code": 0,
+      "ms": 8000,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "site1.sbin.none.work",
+      "direct": false,
+      "code": 0,
+      "ms": 745,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "chengtu.vip",
+      "direct": false,
+      "code": 0,
+      "ms": 378,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "subscription15.sbin.none.work",
+      "direct": false,
+      "code": 0,
+      "ms": 612,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "sub.artarch.ai",
+      "direct": false,
+      "code": 0,
+      "ms": 540,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "milujiasu.com",
+      "direct": false,
+      "code": 0,
+      "ms": 713,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "sub.route.pub",
+      "direct": false,
+      "code": 0,
+      "ms": 1121,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "xboard.wkings.net",
+      "direct": false,
+      "code": 0,
+      "ms": 8001,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "anyfly.net",
+      "direct": false,
+      "code": 0,
+      "ms": 1410,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "qifei.kalami.dpdns.org",
+      "direct": false,
+      "code": 0,
+      "ms": 8002,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "hywcloud.store",
+      "direct": false,
+      "code": 0,
+      "ms": 428,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "hyvvcloud.online",
+      "direct": false,
+      "code": 0,
+      "ms": 1048,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "oceanastar.com",
+      "direct": false,
+      "code": 0,
+      "ms": 8006,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "jx-k8p4.jl45378.buzz",
+      "direct": false,
+      "code": 0,
+      "ms": 8002,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "jl45378.sbs",
+      "direct": false,
+      "code": 0,
+      "ms": 8002,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "fast100.org",
+      "direct": false,
+      "code": 0,
+      "ms": 659,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "jl45378.buzz",
+      "direct": false,
+      "code": 0,
+      "ms": 8009,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "koich.sbs",
+      "direct": false,
+      "code": 0,
+      "ms": 807,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "q-yun.net",
+      "direct": false,
+      "code": 0,
+      "ms": 387,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "lovemagiclove.com",
+      "direct": false,
+      "code": 0,
+      "ms": 8005,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "gedy.stellarutils.top",
+      "direct": false,
+      "code": 0,
+      "ms": 4052,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "api1.sdy2021.top",
+      "direct": false,
+      "code": 0,
+      "ms": 8004,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "dyxf.banmapay.com",
+      "direct": false,
+      "code": 0,
+      "ms": 8000,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "jx-q4w8.jl45378.sbs",
+      "direct": false,
+      "code": 0,
+      "ms": 8004,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "cc.zcyapp.cc",
+      "direct": false,
+      "code": 0,
+      "ms": 1014,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "xboard.kingspeed.top",
+      "direct": false,
+      "code": 0,
+      "ms": 8000,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "wuyoulink.sbs",
+      "direct": false,
+      "code": 0,
+      "ms": 767,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "wuyoulianjie.homes",
+      "direct": false,
+      "code": 0,
+      "ms": 1063,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "xboard.qiufeng06.top",
+      "direct": false,
+      "code": 0,
+      "ms": 8014,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "wuyoulink.org",
+      "direct": false,
+      "code": 0,
+      "ms": 927,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "tianti.xyz",
+      "direct": false,
+      "code": 0,
+      "ms": 1337,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "panel.one.net.im",
+      "direct": false,
+      "code": 0,
+      "ms": 8003,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "tiantia.xyz",
+      "direct": false,
+      "code": 0,
+      "ms": 1528,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "wuyoulianjie.xyz",
+      "direct": false,
+      "code": 0,
+      "ms": 1805,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "v2b2.topolink.org",
+      "direct": false,
+      "code": 0,
+      "ms": 8000,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "wuyoulianjie.lol",
+      "direct": false,
+      "code": 0,
+      "ms": 1395,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "tiantito.xyz",
+      "direct": false,
+      "code": 0,
+      "ms": 1539,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "tianticom.xyz",
+      "direct": false,
+      "code": 0,
+      "ms": 1840,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "wuyoulink.lol",
+      "direct": false,
+      "code": 0,
+      "ms": 1884,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "kuail66.com",
+      "direct": false,
+      "code": 0,
+      "ms": 2113,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "tiantitx.xyz",
+      "direct": false,
+      "code": 0,
+      "ms": 2318,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "jc.wepanel.pp.ua",
+      "direct": false,
+      "code": 0,
+      "ms": 8008,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "117171.com",
+      "direct": false,
+      "code": 0,
+      "ms": 8009,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "tiant.co",
+      "direct": false,
+      "code": 0,
+      "ms": 2575,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "wuyoulianjie.sbs",
+      "direct": false,
+      "code": 0,
+      "ms": 2291,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "singal.mom",
+      "direct": false,
+      "code": 0,
+      "ms": 1928,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "onenet.sbs",
+      "direct": false,
+      "code": 0,
+      "ms": 1831,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "sudeepta.365tsb.eu.cc",
+      "direct": false,
+      "code": 0,
+      "ms": 8002,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "gucnxae.qmcy.us.ci",
+      "direct": false,
+      "code": 0,
+      "ms": 1300,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "y2.yihaodlu.com",
+      "direct": false,
+      "code": 0,
+      "ms": 958,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "chainbreaker.uk",
+      "direct": false,
+      "code": 0,
+      "ms": 771,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "cibo.in",
+      "direct": false,
+      "code": 0,
+      "ms": 780,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "wanguoyun.net",
+      "direct": false,
+      "code": 0,
+      "ms": 1168,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "yunroam.com",
+      "direct": false,
+      "code": 0,
+      "ms": 1067,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "xiaofeixiong.site",
+      "direct": false,
+      "code": 0,
+      "ms": 1119,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "admin.henglian.click",
+      "direct": false,
+      "code": 0,
+      "ms": 1483,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "m.mingfeng-mall.xyz",
+      "direct": false,
+      "code": 0,
+      "ms": 1971,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "fsucy.ddnsgeek.com",
+      "direct": false,
+      "code": 0,
+      "ms": 1477,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "sigmoid.mlperf.pw",
+      "direct": false,
+      "code": 0,
+      "ms": 7999,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "xn--9kqv4zdq7a.com",
+      "direct": false,
+      "code": 0,
+      "ms": 1664,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "xx.aiwanxiongxiong.com",
+      "direct": false,
+      "code": 0,
+      "ms": 1240,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "panel.s2c.space",
+      "direct": false,
+      "code": 0,
+      "ms": 998,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "good.aijiasu.xyz",
+      "direct": false,
+      "code": 0,
+      "ms": 1083,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "one.ajiasu.top",
+      "direct": false,
+      "code": 0,
+      "ms": 253,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "dash.niulaijichang.xyz",
+      "direct": false,
+      "code": 0,
+      "ms": 440,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "user.niulaijichang.top",
+      "direct": false,
+      "code": 0,
+      "ms": 219,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "yun.xfjyun.tech",
+      "direct": false,
+      "code": 0,
+      "ms": 394,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "taige.us",
+      "direct": false,
+      "code": 0,
+      "ms": 4585,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "vpn.zicnet.vn",
+      "direct": false,
+      "code": 0,
+      "ms": 463,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "my.staracc.xyz",
+      "direct": false,
+      "code": 0,
+      "ms": 8001,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "app.netflow.work",
+      "direct": false,
+      "code": 0,
+      "ms": 1393,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "heisfree.net",
+      "direct": false,
+      "code": 0,
+      "ms": 240,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "cxvpn.cn",
+      "direct": false,
+      "code": 0,
+      "ms": 594,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "qx.frcloud.online",
+      "direct": false,
+      "code": 0,
+      "ms": 8013,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "starfirewall.com",
+      "direct": false,
+      "code": 0,
+      "ms": 8001,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "shenxingcloud.top",
+      "direct": false,
+      "code": 0,
+      "ms": 581,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "account.starfirewall.com",
+      "direct": false,
+      "code": 0,
+      "ms": 8007,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "jichang.queencloud.net",
+      "direct": false,
+      "code": 0,
+      "ms": 249,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "fengkong.kele812.xyz",
+      "direct": false,
+      "code": 0,
+      "ms": 90,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "sjc.hief.store",
+      "direct": false,
+      "code": 0,
+      "ms": 8003,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "inet.mom",
+      "direct": false,
+      "code": 0,
+      "ms": 8014,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "a.shenjs1.com",
+      "direct": false,
+      "code": 0,
+      "ms": 8014,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "shenjs1.com",
+      "direct": false,
+      "code": 0,
+      "ms": 8003,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "proxy.zddw.io",
+      "direct": false,
+      "code": 0,
+      "ms": 8007,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "vip.kksk.me",
+      "direct": false,
+      "code": 0,
+      "ms": 1507,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "mimi.pinklotsbear.click",
+      "direct": false,
+      "code": 0,
+      "ms": 8001,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "hussain.flyvaff.com",
+      "direct": false,
+      "code": 0,
+      "ms": 8004,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "vps1.hankli1214.xyz",
+      "direct": false,
+      "code": 0,
+      "ms": 8003,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "proxy.longcc.edu.kg",
+      "direct": false,
+      "code": 0,
+      "ms": 8001,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "xb.bgp.cm",
+      "direct": false,
+      "code": 0,
+      "ms": 4017,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "app.niulaijichang.top",
+      "direct": false,
+      "code": 0,
+      "ms": 7991,
+      "note": "fetch failed",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "portal.niulaijichang.top",
+      "direct": false,
+      "code": 0,
+      "ms": 8002,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "dash.niulaijichang.top",
+      "direct": false,
+      "code": 0,
+      "ms": 8001,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "moyu.monster",
+      "direct": false,
+      "code": 0,
+      "ms": 8011,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "5thunter.net",
+      "direct": false,
+      "code": 0,
+      "ms": 8015,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    },
+    {
+      "host": "node.miapi.cc",
+      "direct": false,
+      "code": 0,
+      "ms": 8002,
+      "note": "The operation was aborted due ",
+      "name": "",
+      "price": null
+    }
+  ]
+}

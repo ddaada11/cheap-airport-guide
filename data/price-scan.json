@@ -1,0 +1,1392 @@
+{
+  "updated": "2026-11-30T16:20:20.535Z",
+  "total": 142,
+  "withPrice": 12,
+  "cheap": 6,
+  "items": [
+    {
+      "host": "43.139.213.75",
+      "code": 200,
+      "title": "商城系统",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "bridge.rhdnhc.com",
+      "code": 200,
+      "title": "Bridge",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "xn--1br08j38gwtj.com",
+      "code": 200,
+      "title": "序列",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "xship.top",
+      "code": 200,
+      "title": "星链机场|星链VPN - 千兆跑满，只做最快",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "api.trumpyun1.com",
+      "code": 200,
+      "title": "特朗普云",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "v2user.lzcoo.com",
+      "code": 200,
+      "title": "Xboard",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "vpn38.gn0.cc",
+      "code": 200,
+      "title": "VPN38",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "bajie.info",
+      "code": 200,
+      "title": "八戒",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "kukeyun.cc",
+      "code": 200,
+      "title": "酷可云",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "ooicat.net",
+      "code": 200,
+      "title": "登录",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "web3vpn.xyz",
+      "code": 200,
+      "title": "web3养猫场 - 登 录",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "lujiji.top",
+      "code": 200,
+      "title": "星辰VPN - 稳定、快速、简单",
+      "prices": [
+        {
+          "price": 16.5,
+          "gb": null,
+          "cyc": "",
+          "raw": "¥16.50"
+        },
+        {
+          "price": 9.9,
+          "gb": null,
+          "cyc": "",
+          "raw": "¥9.90"
+        },
+        {
+          "price": 65,
+          "gb": null,
+          "cyc": "",
+          "raw": "¥65.00"
+        },
+        {
+          "price": 39,
+          "gb": null,
+          "cyc": "",
+          "raw": "¥39.00"
+        },
+        {
+          "price": 9.9,
+          "gb": null,
+          "cyc": "月",
+          "raw": "¥9.90 / 月"
+        },
+        {
+          "price": 17.77,
+          "gb": null,
+          "cyc": "月",
+          "raw": "¥17.77 / 月"
+        },
+        {
+          "price": 29.62,
+          "gb": null,
+          "cyc": "",
+          "raw": "¥29.62"
+        },
+        {
+          "price": 39,
+          "gb": null,
+          "cyc": "月",
+          "raw": "¥39.00 / 月"
+        }
+      ],
+      "min": 9.9
+    },
+    {
+      "host": "xn--9kq85xcu6b.com",
+      "code": 200,
+      "title": "套路云",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "xinv3.860888.xyz",
+      "code": 200,
+      "title": "Xinv3.0",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "matcha.su",
+      "code": 200,
+      "title": "Matcha Network",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "s.yyzs.de",
+      "code": 200,
+      "title": "机机通",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "panel.rusboost.com",
+      "code": 200,
+      "title": "RusBoost",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "sub2.xyzd.men",
+      "code": 404,
+      "title": "404 Not Found",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "de3.nms267.top",
+      "code": 200,
+      "title": "仙人掌",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "xboard.wkings.net",
+      "code": 200,
+      "title": "自用",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "spiderapp.cc",
+      "code": 200,
+      "title": "毒蜘蛛VPN",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "go.spiderapp.cc",
+      "code": 200,
+      "title": "毒蜘蛛VPN",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "gogobgp.com",
+      "code": 200,
+      "title": "九九",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "dash.hikazuki.net",
+      "code": 200,
+      "title": "",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "wujiecloud.top",
+      "code": 200,
+      "title": "",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "a.kexinyun.app",
+      "code": 200,
+      "title": "Kexin Cloud",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "b.kexinyun.app",
+      "code": 200,
+      "title": "Kexin Cloud",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "gonglingge.com",
+      "code": 200,
+      "title": "供灵阁",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "qifei.kalami.dpdns.org",
+      "code": 200,
+      "title": "起飞",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "xn--9kqr4kt2l.vip",
+      "code": 200,
+      "title": "Kexin Cloud",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "yunzhongque.top",
+      "code": 200,
+      "title": "XBoard",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "oceanastar.com",
+      "code": 200,
+      "title": "蓝星云",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "net.zinc.run",
+      "code": 200,
+      "title": "ZINC NET",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "jx-n3v6.jl45378.buzz",
+      "code": 200,
+      "title": "简讯云",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "jx-c9h3.jl45378.sbs",
+      "code": 200,
+      "title": "简讯云",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "xn--3lr80gc1sl4l.xyz",
+      "code": 200,
+      "title": "卷王机场",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "jx-k8p4.jl45378.buzz",
+      "code": 200,
+      "title": "简讯云",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "jl45378.sbs",
+      "code": 200,
+      "title": "简讯云",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "luwu.lovechina.life",
+      "code": 200,
+      "title": "Luwu",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "jl45378.buzz",
+      "code": 200,
+      "title": "简讯云",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "12yuan.top",
+      "code": 200,
+      "title": "十二元机场",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "jx-q4w8.jl45378.sbs",
+      "code": 200,
+      "title": "简讯云",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "api1.sdy2021.top",
+      "code": 200,
+      "title": "闪电云-0124",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "2x.ffg-g.net",
+      "code": 200,
+      "title": "",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "v2b2.topolink.org",
+      "code": 200,
+      "title": "Xboard",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "wuya.me",
+      "code": 200,
+      "title": "乌鸦云",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "dyxf.banmapay.com",
+      "code": 200,
+      "title": "SuLian Cloud",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "panel.one.net.im",
+      "code": 200,
+      "title": "OneNet",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "xboard.kingspeed.top",
+      "code": 200,
+      "title": "KingSpeed",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "melon.1024.one",
+      "code": 200,
+      "title": "大鸟转转转鸡场",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "lovemagiclove.com",
+      "code": 200,
+      "title": "和平鸽机场",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "site1.sbin.none.work",
+      "code": 200,
+      "title": "SBIN",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "subscription15.sbin.none.work",
+      "code": 200,
+      "title": "SBIN",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "xboard.qiufeng06.top",
+      "code": 200,
+      "title": "秋枫vpn",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "chengtu.vip",
+      "code": 200,
+      "title": "澄途 CloudRoute",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "hermit.best",
+      "code": 200,
+      "title": "隐士",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "sudeepta.365tsb.eu.cc",
+      "code": 200,
+      "title": "星环 · ORBIT",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "milujiasu.com",
+      "code": 200,
+      "title": "米路加速器",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "sub.artarch.ai",
+      "code": 200,
+      "title": "Xboard",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "jc.wepanel.pp.ua",
+      "code": 200,
+      "title": "SecretCloud",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "117171.com",
+      "code": 200,
+      "title": "kongduan",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "sub.route.pub",
+      "code": 200,
+      "title": "RuiSub",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "anyfly.net",
+      "code": 200,
+      "title": "AnyFly · 未见之地",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "next.rka.jp",
+      "code": 200,
+      "title": "ReiaNEXT",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "gedy.stellarutils.top",
+      "code": 200,
+      "title": "大欣机场",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "hywcloud.store",
+      "code": 200,
+      "title": "hyw cloud",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "okxb.ccwu.cc",
+      "code": 200,
+      "title": "大军网络",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "cc.zcyapp.cc",
+      "code": 200,
+      "title": "🌩 Error403 Fixed",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "q-yun.net",
+      "code": 200,
+      "title": "七号星球",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "hyvvcloud.online",
+      "code": 200,
+      "title": "hyw cloud",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "wuyoulianjie.homes",
+      "code": 200,
+      "title": "无忧链接官网｜无忧链接官方网站 WuyouLink",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "fast100.org",
+      "code": 200,
+      "title": "Fast100",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "koich.sbs",
+      "code": 200,
+      "title": "Xboard",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "wuyoulianjie.xyz",
+      "code": 200,
+      "title": "无忧链接使用中心｜无忧链接 WuyouLink 使用教程",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "paraworldlink.com",
+      "code": 200,
+      "title": "ParaWorld VPN - 平行世界 VPN",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "sigmoid.mlperf.pw",
+      "code": 200,
+      "title": "SIGMOID",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "wuyoulianjie.my",
+      "code": 200,
+      "title": "无忧链接产品官网｜无忧链接 WuyouLink 产品介绍",
+      "prices": [
+        {
+          "price": 6,
+          "gb": null,
+          "cyc": "月",
+          "raw": "¥6/月"
+        },
+        {
+          "price": 19,
+          "gb": null,
+          "cyc": "月",
+          "raw": "¥19/月"
+        },
+        {
+          "price": 33,
+          "gb": null,
+          "cyc": "月",
+          "raw": "¥33/月"
+        }
+      ],
+      "min": 6
+    },
+    {
+      "host": "wuyoulink.sbs",
+      "code": 200,
+      "title": "无忧链接官方验证｜无忧链接官网矩阵",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "tiantia.xyz",
+      "code": 200,
+      "title": "天梯 · 全球节点 · 智能加速",
+      "prices": [
+        {
+          "price": 19,
+          "gb": null,
+          "cyc": "月",
+          "raw": "¥19/月"
+        }
+      ],
+      "min": 19
+    },
+    {
+      "host": "tianti.xyz",
+      "code": 200,
+      "title": "天梯 · 全球节点 · 智能加速",
+      "prices": [
+        {
+          "price": 19,
+          "gb": null,
+          "cyc": "月",
+          "raw": "¥19/月"
+        }
+      ],
+      "min": 19
+    },
+    {
+      "host": "wuyoulink.org",
+      "code": 200,
+      "title": "无忧链接中文品牌官网｜无忧链接 WuyouLink",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "tianticom.xyz",
+      "code": 200,
+      "title": "天梯 · 官方入口",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "wuyoulianjie.lol",
+      "code": 200,
+      "title": "无忧链接官方入口｜无忧链接官网矩阵",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "tiantito.xyz",
+      "code": 200,
+      "title": "天梯 VPN · 畅享全球内容",
+      "prices": [
+        {
+          "price": 10,
+          "gb": null,
+          "cyc": "",
+          "raw": "10元"
+        }
+      ],
+      "min": 10
+    },
+    {
+      "host": "kuail66.com",
+      "code": 200,
+      "title": "快连",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "tiantitx.xyz",
+      "code": 200,
+      "title": "天梯 · 全球节点 · 智能加速",
+      "prices": [
+        {
+          "price": 19,
+          "gb": null,
+          "cyc": "月",
+          "raw": "¥19/月"
+        }
+      ],
+      "min": 19
+    },
+    {
+      "host": "my.staracc.xyz",
+      "code": 200,
+      "title": "Starfirewall",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "wuyoulianjie.sbs",
+      "code": 200,
+      "title": "无忧链接功能官网｜无忧链接 WuyouLink 功能矩阵",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "qx.frcloud.online",
+      "code": 200,
+      "title": "ちひろ云",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "wuyoulink.lol",
+      "code": 200,
+      "title": "无忧链接 - 2026年极速秒开的网络加速器，优质机场推荐",
+      "prices": [
+        {
+          "price": 79,
+          "gb": null,
+          "cyc": "年",
+          "raw": "¥79 /年"
+        },
+        {
+          "price": 19,
+          "gb": null,
+          "cyc": "",
+          "raw": "¥19"
+        },
+        {
+          "price": 12.92,
+          "gb": null,
+          "cyc": "月",
+          "raw": "¥12.92 /月"
+        },
+        {
+          "price": 34.68,
+          "gb": null,
+          "cyc": "",
+          "raw": "¥34.68"
+        },
+        {
+          "price": 65.28,
+          "gb": null,
+          "cyc": "",
+          "raw": "¥65.28"
+        },
+        {
+          "price": 123.76,
+          "gb": null,
+          "cyc": "",
+          "raw": "¥123.76"
+        },
+        {
+          "price": 33,
+          "gb": null,
+          "cyc": "",
+          "raw": "¥33"
+        },
+        {
+          "price": 22.44,
+          "gb": null,
+          "cyc": "月",
+          "raw": "¥22.44 /月"
+        },
+        {
+          "price": 60.52,
+          "gb": null,
+          "cyc": "",
+          "raw": "¥60.52"
+        },
+        {
+          "price": 114.24,
+          "gb": null,
+          "cyc": "",
+          "raw": "¥114.24"
+        },
+        {
+          "price": 214.88,
+          "gb": null,
+          "cyc": "",
+          "raw": "¥214.88"
+        },
+        {
+          "price": 77,
+          "gb": null,
+          "cyc": "",
+          "raw": "¥77"
+        }
+      ],
+      "min": 12.92
+    },
+    {
+      "host": "starfirewall.com",
+      "code": 200,
+      "title": "Starfirewall · 现在开始，连接更大的世界",
+      "prices": [
+        {
+          "price": 329,
+          "gb": null,
+          "cyc": "年",
+          "raw": "¥329 / 年"
+        },
+        {
+          "price": 27,
+          "gb": null,
+          "cyc": "月",
+          "raw": "27 元 / 月"
+        },
+        {
+          "price": 89,
+          "gb": null,
+          "cyc": "月",
+          "raw": "¥89 / 月"
+        },
+        {
+          "price": 89,
+          "gb": null,
+          "cyc": "",
+          "raw": "89 元"
+        }
+      ],
+      "min": 27
+    },
+    {
+      "host": "tiant.co",
+      "code": 200,
+      "title": "天梯 · 官方入口",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "inet.mom",
+      "code": 200,
+      "title": "FastFox",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "singal.mom",
+      "code": 200,
+      "title": "FastFox",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "shenjs1.com",
+      "code": 200,
+      "title": "神秘加速",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "sjc.hief.store",
+      "code": 200,
+      "title": "Qi私家车",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "onenet.sbs",
+      "code": 200,
+      "title": "FastFox",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "a.shenjs1.com",
+      "code": 200,
+      "title": "神秘加速",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "proxy.zddw.io",
+      "code": 200,
+      "title": "VTB-LINK Proxy",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "account.starfirewall.com",
+      "code": 200,
+      "title": "Starfirewall",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "gucnxae.qmcy.us.ci",
+      "code": 200,
+      "title": "XBoard",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "y2.yihaodlu.com",
+      "code": 200,
+      "title": "One · 用户中心",
+      "prices": [
+        {
+          "price": 18,
+          "gb": null,
+          "cyc": "月",
+          "raw": "¥18 / 月"
+        },
+        {
+          "price": 180,
+          "gb": null,
+          "cyc": "年",
+          "raw": "¥180 / 年"
+        },
+        {
+          "price": 36,
+          "gb": null,
+          "cyc": "月",
+          "raw": "¥36 / 月"
+        },
+        {
+          "price": 360,
+          "gb": null,
+          "cyc": "年",
+          "raw": "¥360 / 年"
+        },
+        {
+          "price": 68,
+          "gb": null,
+          "cyc": "月",
+          "raw": "¥68 / 月"
+        },
+        {
+          "price": 680,
+          "gb": null,
+          "cyc": "年",
+          "raw": "¥680 / 年"
+        }
+      ],
+      "min": 18
+    },
+    {
+      "host": "cibo.in",
+      "code": 200,
+      "title": "Xboard",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "xiaofeixiong.site",
+      "code": 200,
+      "title": "小飞熊",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "wanguoyun.net",
+      "code": 200,
+      "title": "EZ-DEMO-TITLE",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "chainbreaker.uk",
+      "code": 200,
+      "title": "ChainBreaker",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "proxy.longcc.edu.kg",
+      "code": 200,
+      "title": "JaydenProxy",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "m.mingfeng-mall.xyz",
+      "code": 200,
+      "title": "云起机场｜高速稳定的网络加速服务",
+      "prices": [
+        {
+          "price": 12,
+          "gb": null,
+          "cyc": "",
+          "raw": "¥12"
+        },
+        {
+          "price": 6,
+          "gb": null,
+          "cyc": "",
+          "raw": "¥6"
+        },
+        {
+          "price": 20,
+          "gb": null,
+          "cyc": "",
+          "raw": "¥20 /"
+        },
+        {
+          "price": 10,
+          "gb": null,
+          "cyc": "",
+          "raw": "¥10"
+        },
+        {
+          "price": 4,
+          "gb": null,
+          "cyc": "",
+          "raw": "¥4"
+        },
+        {
+          "price": 1,
+          "gb": null,
+          "cyc": "",
+          "raw": "¥1"
+        },
+        {
+          "price": 99,
+          "gb": null,
+          "cyc": "月",
+          "raw": "¥99/月"
+        },
+        {
+          "price": 399,
+          "gb": null,
+          "cyc": "",
+          "raw": "¥ 399"
+        },
+        {
+          "price": 599,
+          "gb": null,
+          "cyc": "月",
+          "raw": "¥ 599 / 月"
+        }
+      ],
+      "min": 1
+    },
+    {
+      "host": "hussain.flyvaff.com",
+      "code": 200,
+      "title": "FlyV 线路检测",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "vps1.hankli1214.xyz",
+      "code": 200,
+      "title": "云起机场｜高速稳定的网络加速服务",
+      "prices": [
+        {
+          "price": 12,
+          "gb": null,
+          "cyc": "",
+          "raw": "¥12"
+        },
+        {
+          "price": 6,
+          "gb": null,
+          "cyc": "",
+          "raw": "¥6"
+        },
+        {
+          "price": 20,
+          "gb": null,
+          "cyc": "",
+          "raw": "¥20 /"
+        },
+        {
+          "price": 10,
+          "gb": null,
+          "cyc": "",
+          "raw": "¥10"
+        },
+        {
+          "price": 4,
+          "gb": null,
+          "cyc": "",
+          "raw": "¥4"
+        },
+        {
+          "price": 1,
+          "gb": null,
+          "cyc": "",
+          "raw": "¥1"
+        },
+        {
+          "price": 99,
+          "gb": null,
+          "cyc": "月",
+          "raw": "¥99/月"
+        },
+        {
+          "price": 399,
+          "gb": null,
+          "cyc": "",
+          "raw": "¥ 399"
+        },
+        {
+          "price": 599,
+          "gb": null,
+          "cyc": "月",
+          "raw": "¥ 599 / 月"
+        }
+      ],
+      "min": 1
+    },
+    {
+      "host": "taige.us",
+      "code": 200,
+      "title": "卡皮巴拉",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "gohezu.cn",
+      "code": 200,
+      "title": "Xboard",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "admin.henglian.click",
+      "code": 200,
+      "title": "恒连VPN",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "mimi.pinklotsbear.click",
+      "code": 200,
+      "title": "草莓云",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "xn--9kqv4zdq7a.com",
+      "code": 200,
+      "title": "药娘云™官网｜高性价比机场，100GB 月付 ¥1.99 起",
+      "prices": [
+        {
+          "price": 1.99,
+          "gb": null,
+          "cyc": "",
+          "raw": "¥1.99"
+        },
+        {
+          "price": 5.55,
+          "gb": null,
+          "cyc": "",
+          "raw": "¥5.55"
+        },
+        {
+          "price": 1.99,
+          "gb": null,
+          "cyc": "月",
+          "raw": "¥1.99/月"
+        },
+        {
+          "price": 3.88,
+          "gb": null,
+          "cyc": "月",
+          "raw": "¥3.88/月"
+        },
+        {
+          "price": 5.55,
+          "gb": null,
+          "cyc": "月",
+          "raw": "¥5.55/月"
+        },
+        {
+          "price": 18.88,
+          "gb": null,
+          "cyc": "月",
+          "raw": "¥18.88/月"
+        },
+        {
+          "price": 28.88,
+          "gb": null,
+          "cyc": "月",
+          "raw": "¥28.88/月"
+        },
+        {
+          "price": 19.99,
+          "gb": null,
+          "cyc": "",
+          "raw": "¥19.99"
+        }
+      ],
+      "min": 1.99
+    },
+    {
+      "host": "yunroam.com",
+      "code": 200,
+      "title": "Yunroam",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "panel.s2c.space",
+      "code": 200,
+      "title": "S2C",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "fsucy.ddnsgeek.com",
+      "code": 200,
+      "title": "CyberLink",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "xx.aiwanxiongxiong.com",
+      "code": 200,
+      "title": "火云邪神",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "good.aijiasu.xyz",
+      "code": 200,
+      "title": "爱加速",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "app.niulaijichang.top",
+      "code": 200,
+      "title": "牛来",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "portal.niulaijichang.top",
+      "code": 200,
+      "title": "牛来",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "dash.niulaijichang.xyz",
+      "code": 200,
+      "title": "牛来",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "app.netflow.work",
+      "code": 200,
+      "title": "NetFlow 直连节点",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "moyu.monster",
+      "code": 200,
+      "title": "墨羽云",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "yun.xfjyun.tech",
+      "code": 200,
+      "title": "小飞机云",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "user.niulaijichang.top",
+      "code": 200,
+      "title": "牛来",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "heisfree.net",
+      "code": 200,
+      "title": "Xboard",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "dash.niulaijichang.top",
+      "code": 200,
+      "title": "牛来",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "one.ajiasu.top",
+      "code": 200,
+      "title": "爱加速",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "xb.bgp.cm",
+      "code": 200,
+      "title": "XiaoMI",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "jichang.queencloud.net",
+      "code": 200,
+      "title": "女皇云机场",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "shenxingcloud.top",
+      "code": 200,
+      "title": "Xboard",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "5thunter.net",
+      "code": 200,
+      "title": "5T-猎人",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "vpn.zicnet.vn",
+      "code": 200,
+      "title": "ZicNet VPN",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "airnet.8mi.tech",
+      "code": 200,
+      "title": "以蓝只因网",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "cxvpn.cn",
+      "code": 200,
+      "title": "橙星云",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "panel.020917.xyz",
+      "code": 200,
+      "title": "anning的私有云",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "fengkong.kele812.xyz",
+      "code": 200,
+      "title": "订阅观察 · 登录",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "fengkong.mjvpnx.com",
+      "code": 200,
+      "title": "订阅观察 · 登录",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "node.miapi.cc",
+      "code": 200,
+      "title": "MIAPI",
+      "prices": [],
+      "min": null
+    },
+    {
+      "host": "vip.kksk.me",
+      "code": 200,
+      "title": "𝐊𝐊𝐒𝐊",
+      "prices": [],
+      "min": null
+    }
+  ]
+}

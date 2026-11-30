@@ -1,0 +1,94 @@
+{
+  "at": "2026-11-14",
+  "channels": [
+    "airportshare",
+    "jichangtj",
+    "jichangcha",
+    "dijiajichangtuijian",
+    "airportbbq1"
+  ],
+  "pages": 43,
+  "extracted": 124,
+  "filtered": 86,
+  "tested": 24,
+  "panelConfirmed": [
+    {
+      "host": "kukeyun.cc",
+      "title": "酷可云",
+      "status": "真面板"
+    },
+    {
+      "host": "snow11.us",
+      "title": "吹雪",
+      "status": "真面板"
+    },
+    {
+      "host": "ive.teazhan.com",
+      "title": "茶盏云",
+      "status": "真面板"
+    },
+    {
+      "host": "dengta12.com",
+      "title": "灯塔加速器",
+      "status": "真面板"
+    },
+    {
+      "host": "jp.taishan.pro",
+      "title": "TaiShan Net",
+      "status": "真面板"
+    },
+    {
+      "host": "laomao.biz",
+      "title": "老猫（前置检测页）",
+      "status": "待确认"
+    },
+    {
+      "host": "fba01.fbva-ho0.cc",
+      "title": "FlyingBird 飞鸟",
+      "status": "待确认"
+    },
+    {
+      "host": "pandafan.website",
+      "title": "PandaFan 熊猫翻滚",
+      "status": "待确认"
+    },
+    {
+      "host": "golinkcn.com",
+      "title": "GoLink 回国加速器",
+      "status": "待确认"
+    },
+    {
+      "host": "getmalus.com",
+      "title": "Malus 加速器",
+      "status": "待确认"
+    },
+    {
+      "host": "af.kuaifan.club",
+      "title": "快帆",
+      "status": "待确认"
+    },
+    {
+      "host": "edge-x.lyf520.xyz",
+      "title": "Edge-X",
+      "status": "待确认"
+    }
+  ],
+  "dead": [
+    "aliencloud.net",
+    "h5.yypro.vip",
+    "speedcn.in",
+    "binfeng.site",
+    "miaovpn.com",
+    "1ytcom01.1yunti.net",
+    "naifeistation.com",
+    "octogram.site",
+    "my.cloudn.cc",
+    "cikeyun.club",
+    "huarun.win",
+    "scsc.fefeef.cn",
+    "www.icenova.cc",
+    "blackpink.lulu.autos",
+    "blog.nokecloud.top"
+  ],
+  "note": "来自 5 个 TG 频道 43 页 HTML，共提取 124 个域名，过滤后 86 个，实测 24 个"
+}
