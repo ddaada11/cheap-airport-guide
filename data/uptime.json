@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T11:34:18.400Z",
+  "updated": "2026-12-13T09:19:39.536Z",
   "days": {
     "2026-11-14": {
       "一元机场": {
@@ -1228,6 +1228,50 @@
       "飞鸟云": {
         "ok": true,
         "ms": 248,
+        "code": 200,
+        "note": "",
+        "host": "feiniaoyun.xyz"
+      }
+    },
+    "2026-12-13": {
+      "一元机场": {
+        "ok": true,
+        "ms": 101,
+        "code": 403,
+        "note": "",
+        "host": "xn--4gq62f52gdss.top"
+      },
+      "翻墙侠": {
+        "ok": false,
+        "ms": 10427,
+        "code": 0,
+        "note": "fetch failed",
+        "host": "app.fanqiangxia.com"
+      },
+      "Hneko云": {
+        "ok": true,
+        "ms": 35,
+        "code": 403,
+        "note": "",
+        "host": "hhneko.xyz"
+      },
+      "便宜机场": {
+        "ok": true,
+        "ms": 243,
+        "code": 200,
+        "note": "",
+        "host": "xn--wtq35pfyd55o.co"
+      },
+      "NanoCloud": {
+        "ok": true,
+        "ms": 640,
+        "code": 200,
+        "note": "",
+        "host": "edu.uodoo.bid"
+      },
+      "飞鸟云": {
+        "ok": true,
+        "ms": 233,
         "code": 200,
         "note": "",
         "host": "feiniaoyun.xyz"
