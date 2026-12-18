@@ -1,50 +1,6 @@
 {
-  "updated": "2026-12-17T01:57:20.142Z",
+  "updated": "2026-12-18T01:03:13.585Z",
   "days": {
-    "2026-11-17": {
-      "一元机场": {
-        "ok": true,
-        "ms": 163,
-        "code": 403,
-        "note": "",
-        "host": "xn--4gq62f52gdss.top"
-      },
-      "翻墙侠": {
-        "ok": true,
-        "ms": 95,
-        "code": 403,
-        "note": "",
-        "host": "app.fanqiangxia.com"
-      },
-      "Hneko云": {
-        "ok": true,
-        "ms": 96,
-        "code": 403,
-        "note": "",
-        "host": "hhneko.xyz"
-      },
-      "便宜机场": {
-        "ok": true,
-        "ms": 486,
-        "code": 200,
-        "note": "",
-        "host": "xn--wtq35pfyd55o.co"
-      },
-      "NanoCloud": {
-        "ok": true,
-        "ms": 563,
-        "code": 200,
-        "note": "",
-        "host": "edu.uodoo.bid"
-      },
-      "飞鸟云": {
-        "ok": true,
-        "ms": 95,
-        "code": 403,
-        "note": "",
-        "host": "feiniaoyun.xyz"
-      }
-    },
     "2026-11-18": {
       "一元机场": {
         "ok": true,
@@ -1316,6 +1272,50 @@
       "飞鸟云": {
         "ok": true,
         "ms": 466,
+        "code": 200,
+        "note": "",
+        "host": "feiniaoyun.xyz"
+      }
+    },
+    "2026-12-18": {
+      "一元机场": {
+        "ok": true,
+        "ms": 216,
+        "code": 403,
+        "note": "",
+        "host": "xn--4gq62f52gdss.top"
+      },
+      "翻墙侠": {
+        "ok": false,
+        "ms": 10327,
+        "code": 0,
+        "note": "fetch failed",
+        "host": "app.fanqiangxia.com"
+      },
+      "Hneko云": {
+        "ok": true,
+        "ms": 135,
+        "code": 403,
+        "note": "",
+        "host": "hhneko.xyz"
+      },
+      "便宜机场": {
+        "ok": true,
+        "ms": 428,
+        "code": 200,
+        "note": "",
+        "host": "xn--wtq35pfyd55o.co"
+      },
+      "NanoCloud": {
+        "ok": true,
+        "ms": 815,
+        "code": 200,
+        "note": "",
+        "host": "edu.uodoo.bid"
+      },
+      "飞鸟云": {
+        "ok": true,
+        "ms": 265,
         "code": 200,
         "note": "",
         "host": "feiniaoyun.xyz"
