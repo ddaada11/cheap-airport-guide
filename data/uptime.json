@@ -1,50 +1,6 @@
 {
-  "updated": "2026-12-21T00:47:42.429Z",
+  "updated": "2026-12-22T02:55:59.951Z",
   "days": {
-    "2026-11-21": {
-      "一元机场": {
-        "ok": true,
-        "ms": 186,
-        "code": 403,
-        "note": "",
-        "host": "xn--4gq62f52gdss.top"
-      },
-      "翻墙侠": {
-        "ok": true,
-        "ms": 144,
-        "code": 403,
-        "note": "",
-        "host": "app.fanqiangxia.com"
-      },
-      "Hneko云": {
-        "ok": true,
-        "ms": 116,
-        "code": 403,
-        "note": "",
-        "host": "hhneko.xyz"
-      },
-      "便宜机场": {
-        "ok": true,
-        "ms": 414,
-        "code": 200,
-        "note": "",
-        "host": "xn--wtq35pfyd55o.co"
-      },
-      "NanoCloud": {
-        "ok": true,
-        "ms": 682,
-        "code": 200,
-        "note": "",
-        "host": "edu.uodoo.bid"
-      },
-      "飞鸟云": {
-        "ok": true,
-        "ms": 145,
-        "code": 403,
-        "note": "",
-        "host": "feiniaoyun.xyz"
-      }
-    },
     "2026-11-22": {
       "一元机场": {
         "ok": true,
@@ -1316,6 +1272,50 @@
       "飞鸟云": {
         "ok": true,
         "ms": 267,
+        "code": 200,
+        "note": "",
+        "host": "feiniaoyun.xyz"
+      }
+    },
+    "2026-12-22": {
+      "一元机场": {
+        "ok": true,
+        "ms": 188,
+        "code": 403,
+        "note": "",
+        "host": "xn--4gq62f52gdss.top"
+      },
+      "翻墙侠": {
+        "ok": false,
+        "ms": 10017,
+        "code": 0,
+        "note": "fetch failed",
+        "host": "app.fanqiangxia.com"
+      },
+      "Hneko云": {
+        "ok": true,
+        "ms": 96,
+        "code": 403,
+        "note": "",
+        "host": "hhneko.xyz"
+      },
+      "便宜机场": {
+        "ok": true,
+        "ms": 350,
+        "code": 200,
+        "note": "",
+        "host": "xn--wtq35pfyd55o.co"
+      },
+      "NanoCloud": {
+        "ok": true,
+        "ms": 562,
+        "code": 200,
+        "note": "",
+        "host": "edu.uodoo.bid"
+      },
+      "飞鸟云": {
+        "ok": true,
+        "ms": 333,
         "code": 200,
         "note": "",
         "host": "feiniaoyun.xyz"
