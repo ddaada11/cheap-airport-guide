@@ -110,7 +110,7 @@ for (const it of topic.items) {
   lines.push(`| **${it.name}** | ${cells.join(' | ')} | ${rate} |`)
 }
 lines.push('')
-lines.push(`*最近一次检测：${day}（北京时间）｜检测节点：GitHub Actions（境外）*`, '')
+lines.push(`*最近一次检测：${day}（北京时间）｜检测节点：GitHub Actions（境外机房，非国内网络）*`, '')
 
 const block = lines.join('\n')
 

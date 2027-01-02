@@ -146,35 +146,6 @@
         }
       ]
     },
-    "app.fanqiangxia.com": {
-      "name": "翻墙侠",
-      "at": "2026-11-13",
-      "source": "登录后「购买订阅」页截图",
-      "note": "官网 fanqiangxia.com，电报群 @fanqiangxia；1000Mbps 限速 / 不限速极速体验；3/5/10 台设备。年付档的流量口径页面未写明，建议以官网为准",
-      "plans": [
-        {
-          "name": "江湖畅游包",
-          "price": 5.8,
-          "cycle": "月",
-          "gb": 1000,
-          "note": "1000Mbps，5 台设备"
-        },
-        {
-          "name": "至尊无双包",
-          "price": 12.8,
-          "cycle": "月",
-          "gb": 3000,
-          "note": "不限速极速体验，10 台设备"
-        },
-        {
-          "name": "侠客入门包",
-          "price": 28.8,
-          "cycle": "年",
-          "gb": 500,
-          "note": "页面写「500GB 高速流量」，未标注是否每月，按总量理解"
-        }
-      ]
-    },
     "xn--wtq35pfyd55o.co": {
       "name": "便宜机场",
       "at": "2026-11-13",
@@ -202,7 +173,8 @@
     "xn--9kq85xcu6b.com": "套路云 —— 佣金比例 0%",
     "web2.yiduocloud.com": "一朵云 —— 每 GB 0.129 元，比同名单最便宜的贵 64 倍，不符合「低价机场」定位",
     "k.hy2yyds.top": "Hy2yyds —— 未注册成功",
-    "xn--mes91t7ofgnw.com": "悟空机场 —— 未注册成功"
+    "xn--mes91t7ofgnw.com": "悟空机场 —— 未注册成功",
+    "app.fanqiangxia.com": "翻墙侠 —— 2027-01-02 确认官网连不上，已从推荐中剔除"
   },
   "verified2": {
     "avbiu.azjstq.xyz": {
