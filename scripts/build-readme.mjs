@@ -108,14 +108,14 @@ push('| 只写几元一个月 | 同时给出月流量和**每 GB 成本**，同�
 push('')
 push('---', '')
 
-// 对比表
-push('## 便宜机场快速对比（按每 GB 成本排序）', '')
+// 对比表（按入门档标价从低到高排序）
+push('## 便宜机场快速对比（按入门价从低到高排序）', '')
 push('| 机场 | 价格 | 月流量 | 每 GB | 线路 | 入口 |')
 push('| :--- | ---: | ---: | ---: | :--- | :---: |')
 const sorted = [...topic.items].sort((a, b) => {
   const pa = verifiedPrices(a)?.plans?.[0]
   const pb = verifiedPrices(b)?.plans?.[0]
-  return (perGbOf(pa) ?? 99) - (perGbOf(pb) ?? 99)
+  return (pa?.price ?? 9999) - (pb?.price ?? 9999)
 })
 for (const it of sorted) {
   const r = resolve(it)
@@ -158,7 +158,7 @@ push('---', '')
 push('## 常见问题', '')
 push('### 便宜机场哪个好？')
 push(
-  '看每 GB 成本，不看「几元一个月」。同样 100G，有的收 0.2 元、有的收 2 元，差 10 倍。' +
+  '先看入门价，再看每 GB 成本。同样 100G，有的收 0.2 元、有的收 2 元，差 10 倍。' +
     '预算最紧就选每 GB 0.002~0.006 元那一档，日常刷视频、查资料完全够用。',
   ''
 )
